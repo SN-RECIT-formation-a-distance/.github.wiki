@@ -1,5 +1,3 @@
-Welcome to RÉCIT FAD
-
 Our latest package (2022 june 14) is avilable online: 
 
 # Release 2022 june 14
