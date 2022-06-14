@@ -1,4 +1,4 @@
-# Our latest package is avilable online (2022 june 14): 
+# Our latest package is available online (2022 june 14): 
 
 ## Package description
 ### Step A
