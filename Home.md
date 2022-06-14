@@ -2,7 +2,7 @@
 
 ## Release description
 ### Step A
-atto_reciteditor, V1.15.2, [https://github.com/SN-RECIT-formation-a-distance/mp-atto-reciteditor/releases](https://github.com/SN-RECIT-formation-a-distance/mp-atto-reciteditor/releases)
+atto_reciteditor, v1.15.2, [https://github.com/SN-RECIT-formation-a-distance/mp-atto-reciteditor/releases](https://github.com/SN-RECIT-formation-a-distance/mp-atto-reciteditor/releases)
 
 ### Step B
 
