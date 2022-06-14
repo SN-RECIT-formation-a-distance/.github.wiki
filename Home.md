@@ -11,5 +11,5 @@ atto_reciteditor, v1.15.2, [https://github.com/SN-RECIT-formation-a-distance/mp-
 ### RÉCIT Migrate
 
 ### Instructions (french version)
-Workplan installation
-Migrate tool
+* Workplan installation
+* Migrate tool
