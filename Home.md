@@ -38,5 +38,5 @@
 * admintool_recitmigrator, v1.0.3
 
 ### Instructions (french version)
-* Workplan installation
-* Migrate tool
+* Installation du plan de travail sur le serveur Moodle
+* Procédure de migration vers V2
