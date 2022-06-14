@@ -1,6 +1,6 @@
-# Our latest package (2022 june 14) is avilable online: 
+# Our latest package is avilable online (2022 june 14): 
 
-## Release description
+## Package description
 ### Step A
 atto_reciteditor, v1.15.2, [https://github.com/SN-RECIT-formation-a-distance/mp-atto-reciteditor/releases](https://github.com/SN-RECIT-formation-a-distance/mp-atto-reciteditor/releases)
 
