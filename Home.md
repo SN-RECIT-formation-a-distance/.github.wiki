@@ -9,3 +9,7 @@ atto_reciteditor, v1.15.2, [https://github.com/SN-RECIT-formation-a-distance/mp-
 ### Step C
 
 ### RÉCIT Migrate
+
+### Instructions (french version)
+Workplan installation
+Migrate tool
