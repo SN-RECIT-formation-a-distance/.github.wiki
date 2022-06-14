@@ -1,3 +1,4 @@
+![](https://avatars.githubusercontent.com/u/59286256?s=200&v=4)
 # Our latest package is available online (2022 june 15): 
 
 ## Package description
