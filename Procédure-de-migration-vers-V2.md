@@ -1,7 +1,7 @@
 ## Explication
 
 Les enseignants possèdent des cours ayant été créés avec le thème RÉCIT ainsi que le  format de cours RÉCIT.
-Le changement de thème par défaut du serveur (requis) affecte l'affichage des cours. Nous avons créé un outil de migration qui automatise la migration des contenus liés aux 3 plugins suivants pour l'ensemble des cours présents sur votre plateforme:
+Le changement de thème par défaut du serveur affectera l'affichage de tous les cours utilisant le thème/format RÉCIT. Nous avons créé un outil de migration qui automatise la migration des contenus liés aux 3 plugins suivants pour l'ensemble des cours présents sur votre plateforme:
 * thème RÉCIT vers thème RÉCIT V2
 * format RÉCIT (treetopics) vers format RÉCIT V2
 * Cahier de traces V1 (cahiercanada) vers Cahier de traces V2
