@@ -4,7 +4,7 @@ Les enseignants créent des plans de travail pour leurs étudiants/élèves par 
 Pour rendre le plan de travail utilisable, vous devez installer les deux plugins suivants:
 * local_recitworkplan
 * block_recitworkplan
-[En savoir plus](https://www.youtube.com/watch?v=dWQK_JG0b04)
+> [En savoir plus](https://www.youtube.com/watch?v=dWQK_JG0b04)
 
 ***
 
