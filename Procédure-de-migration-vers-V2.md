@@ -44,7 +44,7 @@ Successivement, démarrer la migration
 ![Récit Migrate](https://github.com/SN-RECIT-formation-a-distance/.github/blob/main/wiki/recitmigrator/05_migrate.jpg?raw=true)
 
 ***
-### Les étapes suivantes d'adressent aux enseignants/concepteurs de cours qui utilisent le format de cours «Tuiles»
+# Les étapes suivantes d'adressent aux enseignants/concepteurs de cours qui utilisent le format de cours «Tuiles»
 ***
 ![Format tuiles](https://github.com/SN-RECIT-formation-a-distance/.github/blob/main/wiki/recitmigrator/06_tuiles.jpg?raw=true)
 
