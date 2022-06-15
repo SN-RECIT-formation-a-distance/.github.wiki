@@ -4,5 +4,8 @@ Les enseignants créent des plans de travail à leurs étudiants/élèves par le
 Pour rendre utilisable le plan de travail, vous devez installer les deux plugins suivants:
 * local_recitworkplan
 * block_recitworkplan
+![Bloc plan de travail](https://github.com/SN-RECIT-formation-a-distance/.github/blob/main/wiki/workplan/0_ajout_bloc_consigne.jpg?raw=true)
 
 ## Étapes à suivre
+
+
