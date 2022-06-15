@@ -2,7 +2,7 @@
 
 Les enseignants créent des plans de travail pour leurs étudiants/élèves par le biais d'un bloc qui doit être ajouté dans le tableau de bord des utilisateurs.
 > [En savoir plus](https://www.youtube.com/watch?v=dWQK_JG0b04)
-### Pour rendre le plan de travail utilisable, vous devez installer les deux plugins suivants:
+### Plugins à installer
 * local_recitworkplan
 * block_recitworkplan
 
