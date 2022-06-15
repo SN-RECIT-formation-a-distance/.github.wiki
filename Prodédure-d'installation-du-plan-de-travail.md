@@ -6,8 +6,6 @@ Pour rendre le plan de travail utilisable, vous devez installer les deux plugins
 * block_recitworkplan
 > [En savoir plus](https://www.youtube.com/watch?v=dWQK_JG0b04)
 
-***
-
 ![Bloc plan de travail](https://github.com/SN-RECIT-formation-a-distance/.github/blob/main/wiki/workplan/0_ajout_bloc_consigne.jpg?raw=true)
 ***
 ## Étape 1 : Activer le mode édition 
