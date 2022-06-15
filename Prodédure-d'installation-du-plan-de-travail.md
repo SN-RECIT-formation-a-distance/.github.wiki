@@ -1,6 +1,6 @@
 ## Explication
 
-Les enseignants créent des plans de travail pour leurs étudiants/élèves par le biais d'un bloc que l'administrateur doit ajouter dans le tableau de bord des utilisateurs.
+Les enseignants créent des plans de travail pour leurs étudiants/élèves par le biais d'un bloc que l'administrateur doit ajouter dans le tableau de bord.
 > [En savoir plus](https://www.youtube.com/watch?v=dWQK_JG0b04)
 ### Plugins à installer
 * local_recitworkplan
