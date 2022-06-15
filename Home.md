@@ -40,5 +40,5 @@
 * admintool_recitmigrator, v1.0.3 [https://github.com/SN-RECIT-formation-a-distance/moodle-mod_questionnaire/releases](https://github.com/SN-RECIT-formation-a-distance/moodle-mod_questionnaire/releases)
 
 ### Instructions (french version)
-* Installation du plan de travail sur le serveur Moodle
+* Prodédure d'installation du plan de travail
 * Procédure de migration vers V2
