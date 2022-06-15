@@ -18,13 +18,14 @@ Sélectionner RÉCIT Legacy
 ***
 
 ## Étape 2 : 
-Admin => Présentation => Tableau de bord par défaut
-Activer le mode édition
+Admin => Présentation => Réglages thème
+Autoriser les thèmes de cours
+![Thèmes de cours](https://github.com/SN-RECIT-formation-a-distance/.github/blob/main/wiki/recitmigrator/02_reglages_themes.jpg?raw=true)
 
 ***
 
 ## Étape 3 : 
-Admin => Présentation => Tableau de bord par défaut
+Admin => Cours => Réglages par défaut des cours
 Activer le mode édition
 
 ***
