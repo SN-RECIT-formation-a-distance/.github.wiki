@@ -26,36 +26,36 @@ Autoriser les thèmes de cours
 
 ## Étape 3 : 
 Admin => Cours => Réglages par défaut des cours
-Activer le mode édition
+Si le format actuel est «Format RÉCIT», vous devez sélectionner «Format RÉCIT v2»
+![Format du cours](https://github.com/SN-RECIT-formation-a-distance/.github/blob/main/wiki/recitmigrator/03_reglages_cours.jpg?raw=true)
 
 ***
 
 ## Étape 4 : 
-Admin => Présentation => Tableau de bord par défaut
-Activer le mode édition
+Admin => Plugins=> Gestion des filtres
+Effectuer les changements requis
+![Gestion des filtres](https://github.com/SN-RECIT-formation-a-distance/.github/blob/main/wiki/recitmigrator/04_gestion_filtres.jpg?raw=true)
 
 ***
 
 ## Étape 5 : 
-Admin => Présentation => Tableau de bord par défaut
-Activer le mode édition
+Admin => RÉCIT Migrate
+Successivement, démarrer la migration
+![Récit Migrate](https://github.com/SN-RECIT-formation-a-distance/.github/blob/main/wiki/recitmigrator/05_migrate.jpg?raw=true)
+
+***
+### Les étapes suivantes d'adressent aux enseignants/concepteurs de cours qui utilisent le format de cours «Tuiles»
+***
+![Format tuiles](https://github.com/SN-RECIT-formation-a-distance/.github/blob/main/wiki/recitmigrator/06_tuiles.jpg?raw=true)
+
+## Étape 1 : 
+Cliquer sur l'engrenage puis cliquer ensuite sur Paramètres
+![Paramètres](https://github.com/SN-RECIT-formation-a-distance/.github/blob/main/wiki/recitmigrator/07_tuiles_parametres.jpg?raw=true)
 
 ***
 
-## Étape 6 : 
-Admin => Présentation => Tableau de bord par défaut
-Activer le mode édition
-
-***
-
-## Étape 7 : 
-Admin => Présentation => Tableau de bord par défaut
-Activer le mode édition
-
-***
-
-## Étape 8 : 
-Admin => Présentation => Tableau de bord par défaut
-Activer le mode édition
+## Étape 2 : 
+Déplier la section «Personnalisation du thème RÉCIT» et sélectionner «Aucun menu»
+![Personnalisation](https://github.com/SN-RECIT-formation-a-distance/.github/blob/main/wiki/recitmigrator/08_tuiles_aucun_menu.jpg?raw=true)
 
 ***
