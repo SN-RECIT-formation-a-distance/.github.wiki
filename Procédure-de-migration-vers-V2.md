@@ -49,7 +49,7 @@ Successivement, démarrer la migration
 ![Format tuiles](https://github.com/SN-RECIT-formation-a-distance/.github/blob/main/wiki/recitmigrator/06_tuiles.jpg?raw=true)
 
 ## Étape 1 : 
-Cliquer sur l'engrenage puis cliquer ensuite sur Paramètres
+Cliquer sur l'engrenage puis cliquer sur Paramètres
 ![Paramètres](https://github.com/SN-RECIT-formation-a-distance/.github/blob/main/wiki/recitmigrator/07_tuiles_parametres.jpg?raw=true)
 
 ***
