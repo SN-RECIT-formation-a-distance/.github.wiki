@@ -21,6 +21,11 @@ Activer le mode édition
 
 ***
 
+## Étape 4 : Glisser-déposer le bloc «Plan de travail»
+![Glisser-déposer](https://github.com/SN-RECIT-formation-a-distance/.github/blob/main/wiki/workplan/4_glisser_deposer.jpg?raw=true)
 
+***
+## Étape 5 : Réinitialiser le tableau de bord de tous les utilisateurs
+![Réinitaliser](https://github.com/SN-RECIT-formation-a-distance/.github/blob/main/wiki/workplan/5_reinitialiser.jpg?raw=true)
 
 
