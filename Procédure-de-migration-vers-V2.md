@@ -8,8 +8,7 @@ Le changement de thème par défaut du serveur affectera l'affichage de tous les
 
 ***
 
-![Bloc plan de travail](https://github.com/SN-RECIT-formation-a-distance/.github/blob/main/wiki/workplan/0_ajout_bloc_consigne.jpg?raw=true)
-***
+
 ## Étape 1 : 
 Admin => Présentation => Sélecteur de thème
 Sélectionner RÉCIT Legacy
