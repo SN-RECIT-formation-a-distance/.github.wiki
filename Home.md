@@ -29,7 +29,7 @@
 * theme_recit_science, v2.0.0 [https://github.com/SN-RECIT-formation-a-distance/recitfad-moodle-plugin-theme-recit-science/releases](https://github.com/SN-RECIT-formation-a-distance/recitfad-moodle-plugin-theme-recit-science/releases)
 * theme_recitlegacy, v1.0.2 [https://github.com/SN-RECIT-formation-a-distance/mp-theme-recit-legacy/releases](https://github.com/SN-RECIT-formation-a-distance/mp-theme-recit-legacy/releases)
 * block_recitdiagtagquestion (Not used - uninstall)
-* availibility_rectitagrate (Not used - uninstall)
+* availability_recittagrate (Not used - uninstall)
 
 ### Step C
 * atto_circuit, v1.15.0 [https://github.com/SN-RECIT-formation-a-distance/mp-atto-recitcircuit/releases](https://github.com/SN-RECIT-formation-a-distance/mp-atto-recitcircuit/releases)
