@@ -13,31 +13,31 @@
 
 ### Step B
 
-* atto_recitautolink, v1.16.0 (available at moodle.org) [https://github.com/SN-RECIT-formation-a-distance/mp-atto-autolink/releases](https://github.com/SN-RECIT-formation-a-distance/mp-atto-autolink/releases)
-* block_recitworkplan, v1.0.0 [https://github.com/SN-RECIT-formation-a-distance/mp-block-recitworkplan/releases](https://github.com/SN-RECIT-formation-a-distance/mp-block-recitworkplan/releases)
-* format_treetopics-v1.15.1 [https://github.com/SN-RECIT-formation-a-distance/mp-format-recit/releases](https://github.com/SN-RECIT-formation-a-distance/mp-format-recit/releases) (needed for migration)
-* format_recit, v2.1.1 [https://github.com/SN-RECIT-formation-a-distance/mp-format-recit/releases](https://github.com/SN-RECIT-formation-a-distance/mp-format-recit/releases)
-* local_recitdashboard, v.1.15.2 [https://github.com/SN-RECIT-formation-a-distance/mp-local-recitdashboard/releases](https://github.com/SN-RECIT-formation-a-distance/mp-local-recitdashboard/releases)
-* mod_recitcahiercanada, v1.15.0 [https://github.com/SN-RECIT-formation-a-distance/mp-mod-recitcahiertraces/releases](https://github.com/SN-RECIT-formation-a-distance/mp-mod-recitcahiertraces/releases) (needed for migration)
-* mod_recitcahiertraces, v2.1.1 [https://github.com/SN-RECIT-formation-a-distance/mp-mod-recitcahiertraces/releases](https://github.com/SN-RECIT-formation-a-distance/mp-mod-recitcahiertraces/releases)
-* qtype_numericalrecit, v1.15.2 https://github.com/SN-RECIT-formation-a-distance/moodle-qtype_numericalrecit/releases (available at moodle.org)
-* theme_recit_anglais, v2.0.0 [https://github.com/SN-RECIT-formation-a-distance/recitfad-moodle-plugin-theme-recit-anglais/releases](https://github.com/SN-RECIT-formation-a-distance/recitfad-moodle-plugin-theme-recit-anglais/releases)
-* theme_recit_art, v2.0.0 [https://github.com/SN-RECIT-formation-a-distance/recitfad-moodle-plugin-theme-recit-art/releases](https://github.com/SN-RECIT-formation-a-distance/recitfad-moodle-plugin-theme-recit-art/releases)
-* theme_recit_francais, v2.0.0 [https://github.com/SN-RECIT-formation-a-distance/recitfad-moodle-plugin-theme-recit-francais/releases](https://github.com/SN-RECIT-formation-a-distance/recitfad-moodle-plugin-theme-recit-francais/releases)
-* theme_recit_histoire, v2.0.0 [https://github.com/SN-RECIT-formation-a-distance/recitfad-moodle-plugin-theme-recit-histoire/releases](https://github.com/SN-RECIT-formation-a-distance/recitfad-moodle-plugin-theme-recit-histoire/releases)
-* theme_recit_mathematique, v2.0.0 [https://github.com/SN-RECIT-formation-a-distance/recitfas-moodle-plugin-theme-recit-mathematique/releases](https://github.com/SN-RECIT-formation-a-distance/recitfas-moodle-plugin-theme-recit-mathematique/releases)
-* theme_recit_science, v2.0.0 [https://github.com/SN-RECIT-formation-a-distance/recitfad-moodle-plugin-theme-recit-science/releases](https://github.com/SN-RECIT-formation-a-distance/recitfad-moodle-plugin-theme-recit-science/releases)
-* theme_recitlegacy, v1.0.2 [https://github.com/SN-RECIT-formation-a-distance/mp-theme-recit-legacy/releases](https://github.com/SN-RECIT-formation-a-distance/mp-theme-recit-legacy/releases)
+* [atto_recitautolink, v1.16.0](https://github.com/SN-RECIT-formation-a-distance/mp-atto-autolink/releases) (available at moodle.org)
+* [block_recitworkplan, v1.0.0](https://github.com/SN-RECIT-formation-a-distance/mp-block-recitworkplan/releases)
+* [format_treetopics-v1.15.1](https://github.com/SN-RECIT-formation-a-distance/mp-format-recit/releases) (needed for migration)
+* [format_recit, v2.1.1](https://github.com/SN-RECIT-formation-a-distance/mp-format-recit/releases)
+* [local_recitdashboard, v.1.15.2](https://github.com/SN-RECIT-formation-a-distance/mp-local-recitdashboard/releases)
+* [mod_recitcahiercanada, v1.15.0](https://github.com/SN-RECIT-formation-a-distance/mp-mod-recitcahiertraces/releases) (needed for migration)
+* [mod_recitcahiertraces, v2.1.1](https://github.com/SN-RECIT-formation-a-distance/mp-mod-recitcahiertraces/releases)
+* [qtype_numericalrecit, v1.15.2](https://github.com/SN-RECIT-formation-a-distance/moodle-qtype_numericalrecit/releases) (available at moodle.org)
+* [theme_recit_anglais, v2.0.0](https://github.com/SN-RECIT-formation-a-distance/recitfad-moodle-plugin-theme-recit-anglais/releases)
+* [theme_recit_art, v2.0.0](https://github.com/SN-RECIT-formation-a-distance/recitfad-moodle-plugin-theme-recit-art/releases)
+* [theme_recit_francais, v2.0.0](https://github.com/SN-RECIT-formation-a-distance/recitfad-moodle-plugin-theme-recit-francais/releases)
+* [theme_recit_histoire, v2.0.0](https://github.com/SN-RECIT-formation-a-distance/recitfad-moodle-plugin-theme-recit-histoire/releases)
+* [theme_recit_mathematique, v2.0.0](https://github.com/SN-RECIT-formation-a-distance/recitfas-moodle-plugin-theme-recit-mathematique/releases)
+* [theme_recit_science, v2.0.0](https://github.com/SN-RECIT-formation-a-distance/recitfad-moodle-plugin-theme-recit-science/releases)
+* [theme_recitlegacy, v1.0.2](https://github.com/SN-RECIT-formation-a-distance/mp-theme-recit-legacy/releases)
 * ***block_recitdiagtagquestion (Not used - uninstall)***
 * ***availability_recittagrate (Not used - uninstall)***
 
 ### Step C
-* atto_circuit, v1.15.0 [https://github.com/SN-RECIT-formation-a-distance/mp-atto-recitcircuit/releases](https://github.com/SN-RECIT-formation-a-distance/mp-atto-recitcircuit/releases)
-* filter_recitcahiertraces, v2.0.2 [https://github.com/SN-RECIT-formation-a-distance/mp-filter-recitcahiertraces/releases](https://github.com/SN-RECIT-formation-a-distance/mp-filter-recitcahiertraces/releases)
-* mod_questionnaire, r14-v1.0 [https://github.com/SN-RECIT-formation-a-distance/moodle-mod_questionnaire/releases](https://github.com/SN-RECIT-formation-a-distance/moodle-mod_questionnaire/releases)
-* mod_tab, v1.15.0 [https://github.com/SN-RECIT-formation-a-distance/moodle-mod_tab/releases](https://github.com/SN-RECIT-formation-a-distance/moodle-mod_tab/releases)
+* [atto_circuit, v1.15.0](https://github.com/SN-RECIT-formation-a-distance/mp-atto-recitcircuit/releases)
+* [filter_recitcahiertraces, v2.0.2](https://github.com/SN-RECIT-formation-a-distance/mp-filter-recitcahiertraces/releases)
+* [mod_questionnaire, r14-v1.0](https://github.com/SN-RECIT-formation-a-distance/moodle-mod_questionnaire/releases)
+* [mod_tab, v1.15.0](https://github.com/SN-RECIT-formation-a-distance/moodle-mod_tab/releases)
 ### RÉCIT Migrate
-* admintool_recitmigrator, v1.0.3 [https://github.com/SN-RECIT-formation-a-distance/moodle-mod_questionnaire/releases](https://github.com/SN-RECIT-formation-a-distance/moodle-mod_questionnaire/releases)
+* [admintool_recitmigrator, v1.0.3](https://github.com/SN-RECIT-formation-a-distance/moodle-mod_questionnaire/releases)
 
 ### Instructions (french version)
 * ***[Procédure d'installation du plan de travail](https://github.com/SN-RECIT-formation-a-distance/.github/wiki/Prod%C3%A9dure-d'installation-du-plan-de-travail)***
