@@ -1,5 +1,5 @@
 ![](https://avatars.githubusercontent.com/u/59286256?s=200&v=4)
-# Our latest package is available online (2022 june 21): [plugins_recit_21_juin_2022.zip](https://github.com/SN-RECIT-formation-a-distance/.github/blob/main/wiki/releases/plugins_recit_21_juin_2022.zip)
+# Our latest package is available online (2022 june 22): [plugins_recit_22_juin_2022.zip](https://github.com/SN-RECIT-formation-a-distance/.github/blob/main/wiki/releases/plugins_recit_21_juin_2022.zip)
 
 ## Package description
 ### Step A
