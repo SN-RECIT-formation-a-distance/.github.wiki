@@ -40,5 +40,5 @@
 * admintool_recitmigrator, v1.0.3 [https://github.com/SN-RECIT-formation-a-distance/moodle-mod_questionnaire/releases](https://github.com/SN-RECIT-formation-a-distance/moodle-mod_questionnaire/releases)
 
 ### Instructions (french version)
-* [Procédure d'installation du plan de travail](https://github.com/SN-RECIT-formation-a-distance/.github/wiki/Prod%C3%A9dure-d'installation-du-plan-de-travail)
-* [Procédure de migration vers V2](https://github.com/SN-RECIT-formation-a-distance/.github/wiki/Proc%C3%A9dure-de-migration-vers-V2)
+* ***[Procédure d'installation du plan de travail](https://github.com/SN-RECIT-formation-a-distance/.github/wiki/Prod%C3%A9dure-d'installation-du-plan-de-travail)***
+* ***[Procédure de migration vers V2](https://github.com/SN-RECIT-formation-a-distance/.github/wiki/Proc%C3%A9dure-de-migration-vers-V2)***
