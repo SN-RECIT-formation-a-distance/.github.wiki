@@ -18,3 +18,6 @@
 
 ***
 ![Outils de création du RÉCIT](https://github.com/SN-RECIT-formation-a-distance/.github/blob/main/wiki/recitmigrator/impacts_migration_v2/6.outils_creation.jpg)
+
+***
+![Contrat retiré dans le format V2](https://github.com/SN-RECIT-formation-a-distance/.github/blob/main/wiki/recitmigrator/impacts_migration_v2/7.contrat.jpg)
