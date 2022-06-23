@@ -1,6 +1,6 @@
 ## Les pages écrans ci-dessous représentent les changement visuels pour les utilisateurs
 
-***
+
 ![Versions](https://github.com/SN-RECIT-formation-a-distance/.github/blob/main/wiki/recitmigrator/impacts_migration_v2/version.jpg)
 ![mode édition](https://github.com/SN-RECIT-formation-a-distance/.github/blob/main/wiki/recitmigrator/impacts_migration_v2/1.mode_edition.jpg)
 
