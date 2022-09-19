@@ -34,7 +34,7 @@
 ### Step C
 * [atto_circuit, v1.15.0](https://github.com/SN-RECIT-formation-a-distance/mp-atto-recitcircuit/releases)
 * [filter_recitcahiertraces, v2.0.2](https://github.com/SN-RECIT-formation-a-distance/mp-filter-recitcahiertraces/releases)
-* [mod_questionnaire, r14-v1.0](https://github.com/SN-RECIT-formation-a-distance/moodle-mod_questionnaire/releases)
+* [mod_questionnaire, 3.11.1 Build -_2022062300_RECIT](https://github.com/SN-RECIT-formation-a-distance/moodle-mod_questionnaire/releases) _new update_
 * [mod_tab, v1.15.0](https://github.com/SN-RECIT-formation-a-distance/moodle-mod_tab/releases)
 ### RÉCIT Migrate
 * [admintool_recitmigrator, v1.0.4](https://github.com/SN-RECIT-formation-a-distance/moodle-mod_questionnaire/releases)
