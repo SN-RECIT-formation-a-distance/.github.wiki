@@ -37,7 +37,7 @@
 * [mod_questionnaire, 3.11.1 Build -_2022062300_RECIT](https://github.com/SN-RECIT-formation-a-distance/moodle-mod_questionnaire/releases) **_updated 2022-09-19_**
 * [mod_tab, v1.15.0](https://github.com/SN-RECIT-formation-a-distance/moodle-mod_tab/releases)
 ### RÉCIT Migrate
-* [admintool_recitmigrator, v1.0.4](https://github.com/SN-RECIT-formation-a-distance/moodle-mod_questionnaire/releases)
+* [admintool_recitmigrator, v1.0.4](https://github.com/SN-RECIT-formation-a-distance/mp-admintool-recitmigrator/releases)
 
 ### Instructions (french version)
 * ***[Procédure d'installation du plan de travail](https://github.com/SN-RECIT-formation-a-distance/.github/wiki/Prod%C3%A9dure-d'installation-du-plan-de-travail)***
