@@ -1,5 +1,5 @@
 ![](https://avatars.githubusercontent.com/u/59286256?s=200&v=4)
-# Our latest package is available online: [plugins_recit_21_octobre_2022.zip](https://github.com/SN-RECIT-formation-a-distance/.github/blob/main/wiki/releases/plugins_recit_21_octobre_2022.zip)
+# Our latest package is available online for Moodle 3.9 and 3.11: [plugins_recit_21_octobre_2022.zip](https://github.com/SN-RECIT-formation-a-distance/.github/blob/main/wiki/releases/plugins_recit_21_octobre_2022.zip)
 
 ## Package description
 ### Step A
