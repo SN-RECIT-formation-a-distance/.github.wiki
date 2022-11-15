@@ -1,0 +1,1 @@
+Our beta version is available online for Moodle 4.0: [plugins_recit4.0_beta_15_novembre_2022.zip](https://github.com/SN-RECIT-formation-a-distance/.github/blob/main/wiki/releases/plugins_recit4.0_beta_15_novembre_2022.zip)
