@@ -12,7 +12,7 @@
 
 ### Step B
 
-* [atto_recitautolink-v1.16.0-stable](https://github.com/SN-RECIT-formation-a-distance/mp-atto-autolink/releases) (available at moodle.org)
+* [atto_recitautolink-v1.16.0-stable](https://github.com/SN-RECIT-formation-a-distance/mp-atto-autolink/releases) (available at moodle.org) dependencies = filter_recitactivity
 * [block_recitworkplan-v1.0.0-beta](https://github.com/SN-RECIT-formation-a-distance/mp-block-recitworkplan/releases)
 * [format_recit-v2.2.1-stable](https://github.com/SN-RECIT-formation-a-distance/mp-format-recit/releases)
 * [local_recitdashboard-v1.16.1-beta](https://github.com/SN-RECIT-formation-a-distance/mp-local-recitdashboard/releases)
