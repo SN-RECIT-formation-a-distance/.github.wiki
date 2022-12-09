@@ -6,6 +6,8 @@ Le changement de thème par défaut du serveur affectera l'affichage de tous les
 * format RÉCIT (treetopics) vers format RÉCIT V2
 * Cahier de traces V1 (cahiercanada) vers Cahier de traces V2
 
+Note : l'objectif de la migration consiste à vous permettre à terme (après validation du bon fonctionnement des cours après la migration) de retirer les plugins thème RÉCIT, format RÉCIT (treetopics) et cahier de traces V1(cahiercanada) qui seront abandonnés au profit des nouvelles versions V2 disponibles. 
+
 ***
 
 
