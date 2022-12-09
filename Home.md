@@ -3,7 +3,7 @@
 
 ## Package description
 ### Step A
-* [atto_reciteditor-v1.17.2-stable](https://github.com/SN-RECIT-formation-a-distance/mp-atto-reciteditor/releases)
+* [atto_reciteditor-v1.17.2-stable](https://github.com/SN-RECIT-formation-a-distance/mp-atto-reciteditor/releases) (available at moodle.org)
 *  [atto_recittakepicture-v1.15.0-stable](https://github.com/SN-RECIT-formation-a-distance/moodle-atto_recittakepicture/releases) (available at moodle.org)
 * [filter_recitactivity-v1.16.0-stable](https://github.com/SN-RECIT-formation-a-distance/moodle-filter_recitautolink/releases) (available at moodle.org)
 * [local_recitcommon-v1.15.3-stable](https://github.com/SN-RECIT-formation-a-distance/mp-local-recitcommon/releases)
