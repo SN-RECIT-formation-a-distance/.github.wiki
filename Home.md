@@ -1,5 +1,5 @@
 ![](https://avatars.githubusercontent.com/u/59286256?s=200&v=4)
-# Our latest package is available online for Moodle 3.9 and 3.11: [plugins_recit_21_octobre_2022.zip](https://github.com/SN-RECIT-formation-a-distance/.github/blob/main/wiki/releases/plugins_recit_21_octobre_2022.zip)
+# Our latest package is available online for Moodle 3.9 and 3.11: [plugins_recit_9_decembre_2022.zip](https://github.com/SN-RECIT-formation-a-distance/.github/blob/main/wiki/releases/plugins_recit_9_decembre_2022.zip)
 
 ## Package description
 ### Step A
@@ -8,7 +8,7 @@
 * [filter_recitactivity-v1.16.0-stable](https://github.com/SN-RECIT-formation-a-distance/moodle-filter_recitautolink/releases) (available at moodle.org)
 * [local_recitcommon-v1.15.3-stable](https://github.com/SN-RECIT-formation-a-distance/mp-local-recitcommon/releases)
 * [local_recitworkplan-v1.0.12-beta](https://github.com/SN-RECIT-formation-a-distance/mp-local-recitworkplan/releases)
-* [theme_recit2-v2.2.1-stable](https://github.com/SN-RECIT-formation-a-distance/mp-theme-recit/releases)
+* [theme_recit2-v2.2.2-stable](https://github.com/SN-RECIT-formation-a-distance/mp-theme-recit/releases) _Updated 2022-12-09_
 
 ### Step B
 
