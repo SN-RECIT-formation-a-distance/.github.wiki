@@ -1,5 +1,5 @@
 ![](https://avatars.githubusercontent.com/u/59286256?s=200&v=4)
-# Our latest package is available online for Moodle 3.9 and 3.11: [plugins_recit_9_decembre_2022.zip](https://github.com/SN-RECIT-formation-a-distance/.github/blob/main/wiki/releases/plugins_recit_9_decembre_2022.zip)
+# Our latest package is available online for Moodle 3.9 and 3.11: [plugins_recit_15_decembre_2022.zip](https://github.com/SN-RECIT-formation-a-distance/.github/blob/main/wiki/releases/plugins_recit_15_decembre_2022.zip)
 
 ## Package description
 ### Step A
@@ -7,13 +7,13 @@
 *  [atto_recittakepicture-v1.15.0-stable](https://github.com/SN-RECIT-formation-a-distance/moodle-atto_recittakepicture/releases) (available at moodle.org)
 * [filter_recitactivity-v1.16.0-stable](https://github.com/SN-RECIT-formation-a-distance/moodle-filter_recitautolink/releases) (available at moodle.org)
 * [local_recitcommon-v1.15.3-stable](https://github.com/SN-RECIT-formation-a-distance/mp-local-recitcommon/releases)
-* [local_recitworkplan-v1.0.12-beta](https://github.com/SN-RECIT-formation-a-distance/mp-local-recitworkplan/releases)
+* [local_recitworkplan-v1.1.1-beta](https://github.com/SN-RECIT-formation-a-distance/mp-local-recitworkplan/releases) _Updated 2022-12-15_
 * [theme_recit2-v2.2.2-stable](https://github.com/SN-RECIT-formation-a-distance/mp-theme-recit/releases) _Updated 2022-12-09_
 
 ### Step B
 
-* [atto_recitautolink-v1.16.0-stable](https://github.com/SN-RECIT-formation-a-distance/mp-atto-autolink/releases) (available at moodle.org) dependencies = filter_recitactivity
-* [block_recitworkplan-v1.0.0-beta](https://github.com/SN-RECIT-formation-a-distance/mp-block-recitworkplan/releases) dependencies = local_recitworkplan
+* [atto_recitautolink-v1.16.0-stable](https://github.com/SN-RECIT-formation-a-distance/mp-atto-autolink/releases) (available at moodle.org) 
+* [block_recitworkplan-v1.1.0-beta](https://github.com/SN-RECIT-formation-a-distance/mp-block-recitworkplan/releases) _Updated 2022-12-15_
 * [format_recit-v2.2.1-stable](https://github.com/SN-RECIT-formation-a-distance/mp-format-recit/releases)
 * [local_recitdashboard-v1.16.1-beta](https://github.com/SN-RECIT-formation-a-distance/mp-local-recitdashboard/releases)
 * [mod_recitcahiertraces-v2.1.2-stable](https://github.com/SN-RECIT-formation-a-distance/mp-mod-recitcahiertraces/releases)
