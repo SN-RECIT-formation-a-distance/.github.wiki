@@ -7,13 +7,13 @@
 * atto_recittakepicture-v1.16.0-beta.zip
 * filter_recitactivity-v1.17.0-beta.zip
 * local_recitdashboard-v1.17.1-beta.zip
-* local_recitworkplan-v1.1.0-beta.zip
+* local_recitworkplan-v1.1.0-beta.zip _Updated 2022-12-15_
 * mod_recitcahiertraces-v2.2.0-beta.zip
 * theme_recit2-v3.0.0-beta.zip (Build for Moodle 4.1 - not compatible with 3.11)
 
 ### Step B
 * atto_recitautolink-v1.17.0-beta.zip
-* block_recitworkplan-v1.1.0-beta.zip
+* block_recitworkplan-v1.1.0-beta.zip _Updated 2022-12-15_
 * filter_recitcahiertraces-v2.1.0-beta.zip
 * format_recit-v3.0.0-beta.zip (Build for Moodle 4.1 - not compatible with 3.11)
 * qtype_numericalrecit-v1.16.0-beta.zip
