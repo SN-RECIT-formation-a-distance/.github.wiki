@@ -1,4 +1,4 @@
-## The plugin pack for Moodle 4.0 is available online: [plugins_recit4.1_beta_19_decembre_2022.zip](https://github.com/SN-RECIT-formation-a-distance/.github/blob/main/wiki/releases/plugins_recit4.1_beta_19_decembre_2022.zip)
+## The plugin pack for Moodle 4.1 is available online: [plugins_recit4.1_beta_19_decembre_2022.zip](https://github.com/SN-RECIT-formation-a-distance/.github/blob/main/wiki/releases/plugins_recit4.1_beta_19_decembre_2022.zip)
 
 ## Package description
 ### Step A
