@@ -20,10 +20,12 @@
 * mod_recitcahiertraces-v2.2.1-beta.zip
 
 ### Step B (All Moodle versions)
+* atto_circuit-v1.16.1-stable.zip
 * atto_recitautolink-v1.17.1-stable.zip _(requirement : filter_recitactivity)_
 * block_recitworkplan-v1.1.1-stable.zip _(requirement : local_recitworkplan)_
 * filter_recitcahiertraces-v2.1.0-beta.zip _(requirement : mod_recitcahiertraces)_
 * local_recitdashboard-v1.17.2-stable.zip 
+* mod_tab-v1.16.1-stable.zip
 * qtype_numericalrecit-v1.16.1-stable.zip _(requirement : atto_recittakepicture)_
 * theme_recit_anglais-v2.1.1-stable.zip _(requirement : theme_recit2)_
 * theme_recit_art-v2.1.1-stable.zip _(requirement : theme_recit2)_
@@ -35,9 +37,6 @@
 * ***block_recitdiagtagquestion (Not used - uninstall)***
 * ***availability_recittagrate (Not used - uninstall)***
 
-### Step C (All Moodle versions)
-* atto_circuit-v1.16.1-stable.zip
-* mod_tab-v1.16.1-stable.zip
 
 # Update from V1 version? Download and install the migration pack : [migration_pack.zip](https://github.com/SN-RECIT-formation-a-distance/.github/blob/main/wiki/releases/migration_pack.zip)
 
