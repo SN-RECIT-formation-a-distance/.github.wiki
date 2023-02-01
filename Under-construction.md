@@ -12,14 +12,14 @@
 > * theme_recit2-v3.0.0-beta.zip
 > * format_recit-v3.0.0-beta.zip _(requirement : theme_recit2)_
 > * mod_questionnaire-v4.0.0-recit-beta.zip
-### Step A (All Moodle versions)
+### Step A (Moodle 3.9 - 3.11 - 4.1)
 * atto_reciteditor-v1.18.1-stable.zip (available at moodle.org)
 * atto_recittakepicture-v1.16.1-stable.zip (available at moodle.org)
 * filter_recitactivity-v1.17.1-stable.zip
 * local_recitworkplan-v1.1.3-stable.zip
 * mod_recitcahiertraces-v2.2.1-beta.zip
 
-### Step B (All Moodle versions)
+### Step B (Moodle 3.9 - 3.11 - 4.1)
 * atto_circuit-v1.16.1-stable.zip
 * atto_recitautolink-v1.17.1-stable.zip _(requirement : filter_recitactivity)_
 * block_recitworkplan-v1.1.1-stable.zip _(requirement : local_recitworkplan)_
