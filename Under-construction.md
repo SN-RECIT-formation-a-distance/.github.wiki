@@ -7,11 +7,11 @@
 > #### For Moodle 3.9 and 3.11
 > * theme_recit2-v2.2.6-stable.zip
 > * format_recit-v2.2.1-stable.zip _(requirement : theme_recit2)_
-> * mod_questionnaire-v3.11.1-recit.zip
+> * mod_questionnaire-v3.11.1-recit.zip _(branch of mod_questionnaire)_
 > #### For Moodle 4.1
 > * theme_recit2-v3.0.0-beta.zip
 > * format_recit-v3.0.0-beta.zip _(requirement : theme_recit2)_
-> * mod_questionnaire-v4.0.0-recit-beta.zip
+> * mod_questionnaire-v4.0.0-recit-beta.zip _(branch of mod_questionnaire)_
 ### Step A (For Moodle 3.9 - 3.11 - 4.1)
 * atto_reciteditor-v1.18.1-stable.zip (available at moodle.org)
 * atto_recittakepicture-v1.16.1-stable.zip (available at moodle.org)
@@ -25,7 +25,7 @@
 * block_recitworkplan-v1.1.1-stable.zip _(requirement : local_recitworkplan)_
 * filter_recitcahiertraces-v2.1.0-beta.zip _(requirement : mod_recitcahiertraces)_
 * local_recitdashboard-v1.17.2-stable.zip 
-* mod_tab-v1.16.1-stable.zip
+* mod_tab-v1.16.1-stable.zip _(branch of mod_tab)_
 * qtype_numericalrecit-v1.16.1-stable.zip _(requirement : atto_recittakepicture)_
 * theme_recit_anglais-v2.1.1-stable.zip _(requirement : theme_recit2)_
 * theme_recit_art-v2.1.1-stable.zip _(requirement : theme_recit2)_
