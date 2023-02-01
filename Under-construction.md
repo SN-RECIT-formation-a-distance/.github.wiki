@@ -6,11 +6,11 @@
 ### Prior to step A
 > #### For Moodle 3.9 and 3.11
 > * theme_recit2-v2.2.6-stable.zip
-> * format_recit-v2.2.1-stable.zip
+> * format_recit-v2.2.1-stable.zip _(requirement : theme_recit2)_
 > * mod_questionnaire-v3.11.1-recit.zip
 > #### For Moodle 4.1
 > * theme_recit2-v3.0.0-beta.zip
-> * format_recit-v3.0.0-beta.zip
+> * format_recit-v3.0.0-beta.zip _(requirement : theme_recit2)_
 > * mod_questionnaire-v4.0.0-recit-beta.zip
 ### Step A (All Moodle versions)
 * atto_reciteditor-v1.18.1-stable.zip (available at moodle.org)
@@ -20,18 +20,18 @@
 * mod_recitcahiertraces-v2.2.1-beta.zip
 
 ### Step B (All Moodle versions)
-* atto_recitautolink-v1.17.1-stable.zip
-* block_recitworkplan-v1.1.1-stable.zip
-* filter_recitcahiertraces-v2.1.0-beta.zip
-* local_recitdashboard-v1.17.2-stable.zip
-* qtype_numericalrecit-v1.16.1-stable.zip
-* theme_recit_anglais-v2.1.1-stable.zip
-* theme_recit_art-v2.1.1-stable.zip
-* theme_recit_francais-v2.1.1-stable.zip
-* theme_recit_histoire-v2.1.1-stable.zip
-* theme_recit_mathematique-v2.1.1-stable.zip
-* theme_recit_science-v2.1.1-stable.zip
-* theme_recitlegacy-v1.2.1-stable.zip
+* atto_recitautolink-v1.17.1-stable.zip _(requirement : filter_recitactivity)_
+* block_recitworkplan-v1.1.1-stable.zip _(requirement : local_recitworkplan)_
+* filter_recitcahiertraces-v2.1.0-beta.zip _(requirement : mod_recitcahiertraces)_
+* local_recitdashboard-v1.17.2-stable.zip 
+* qtype_numericalrecit-v1.16.1-stable.zip _(requirement : atto_recittakepicture)_
+* theme_recit_anglais-v2.1.1-stable.zip _(requirement : theme_recit2)_
+* theme_recit_art-v2.1.1-stable.zip _(requirement : theme_recit2)_
+* theme_recit_francais-v2.1.1-stable.zip _(requirement : theme_recit2)_
+* theme_recit_histoire-v2.1.1-stable.zip _(requirement : theme_recit2)_
+* theme_recit_mathematique-v2.1.1-stable.zip _(requirement : theme_recit2)_
+* theme_recit_science-v2.1.1-stable.zip _(requirement : theme_recit2)_
+* theme_recitlegacy-v1.2.1-stable.zip _(requirement : theme_recit2)_
 * ***block_recitdiagtagquestion (Not used - uninstall)***
 * ***availability_recittagrate (Not used - uninstall)***
 
