@@ -8,13 +8,13 @@
 > * theme_recit2-v2.2.6-stable.zip
 > * format_recit-v2.2.1-stable.zip _(requirement : theme_recit2)_
 > * mod_questionnaire-v3.11.1-recit.zip _(branch of mod_questionnaire)_
-> * theme_recit_anglais-v2.0.1-stable
-> * theme_recit_art-v2.0.1-stable
-> * theme_recit_francais-v2.0.1-stable
-> * theme_recit_histoire-v2.0.1-stable
-> * theme_recit_mathematique-v2.0.1-stable
-> * theme_recit_science-v2.0.1-stable
-> * theme_recitlegacy-v1.1.1-stable
+> * theme_recit_anglais-v2.0.1-stable _(requirement : theme_recit2)_
+> * theme_recit_art-v2.0.1-stable _(requirement : theme_recit2)_
+> * theme_recit_francais-v2.0.1-stable _(requirement : theme_recit2)_
+> * theme_recit_histoire-v2.0.1-stable _(requirement : theme_recit2)_
+> * theme_recit_mathematique-v2.0.1-stable _(requirement : theme_recit2)_
+> * theme_recit_science-v2.0.1-stable _(requirement : theme_recit2)_
+> * theme_recitlegacy-v1.1.1-stable _(requirement : theme_recit2)_ 
 > #### For Moodle 4.1
 > * theme_recit2-v3.0.0-beta.zip
 > * format_recit-v3.0.0-beta.zip _(requirement : theme_recit2)_
