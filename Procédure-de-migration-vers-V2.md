@@ -1,13 +1,20 @@
 ## Explication
+Le thème RÉCIT, le FORMAT de cours RÉCIT et le Cahier de traces V1 sont remplacés par 3 nouveaux plugins nommés V2.
+L'objectif de la migration consiste à vous permettre à terme (après validation du bon fonctionnement des cours après la migration) de retirer les plugins thème RÉCIT, format RÉCIT (treetopics) et cahier de traces V1(cahiercanada) **qui seront abandonnés** au profit des nouvelles versions V2 disponibles.
 
-Les enseignants possèdent des cours ayant été créés avec le thème RÉCIT ainsi que le  format de cours RÉCIT.
-Le changement de thème par défaut du serveur affectera l'affichage de tous les cours utilisant le thème/format RÉCIT. Nous avons créé un outil de migration qui automatise la migration des contenus liés aux 3 plugins suivants pour l'ensemble des cours présents sur votre plateforme:
-* thème RÉCIT vers thème RÉCIT V2
-* format RÉCIT (treetopics) vers format RÉCIT V2
-* Cahier de traces V1 (cahiercanada) vers Cahier de traces V2
+## Migration requise
+Les enseignants possèdent des cours ayant été créés avec le thème RÉCIT, le  format de cours RÉCIT et le cahier de traces V1 (cahier canada).
+Le changement de thème par défaut du serveur affectera l'affichage de tous les cours utilisant le thème/format RÉCIT. Nous avons créé un outil de migration qui automatise la migration des paramètres des cours utilisant le thème/format de cours RÉCIT ainsi que le cahier de traces V1 pour tous les cours présents sur la plateforme. 
 
-Note : l'objectif de la migration consiste à vous permettre à terme (après validation du bon fonctionnement des cours après la migration) de retirer les plugins thème RÉCIT, format RÉCIT (treetopics) et cahier de traces V1(cahiercanada) **qui seront abandonnés** au profit des nouvelles versions V2 disponibles. 
+Après la migration,
+* thème RÉCIT devient thème RÉCIT V2
+* format RÉCIT (treetopics) devient format RÉCIT V2
+* Cahier de traces V1 (cahiercanada) est masqué et Cahier de traces V2 est créé à l'intérieur de chaque cours
 
+## Procédure
+Vous devez installer la dernière version du pack ainsi que le pack de migration.
+
+Une fois installé, vous trouvez l'utilitaire de migration dans Admin=> Général => RÉCIT Migrate
 ***
 
 
@@ -45,7 +52,7 @@ Successivement, démarrer la migration
 ![Récit Migrate](https://github.com/SN-RECIT-formation-a-distance/.github/blob/main/wiki/recitmigrator/05_migrate.jpg?raw=true)
 
 ***
-# Les étapes suivantes d'adressent aux enseignants/concepteurs de cours qui utilisent le format de cours «Tuiles»
+# Les étapes suivantes s'adressent aux enseignants/concepteurs de cours qui utilisent le format de cours «Tuiles»
 ***
 ![Format tuiles](https://github.com/SN-RECIT-formation-a-distance/.github/blob/main/wiki/recitmigrator/06_tuiles.jpg?raw=true)
 
