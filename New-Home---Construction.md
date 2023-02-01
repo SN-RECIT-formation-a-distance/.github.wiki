@@ -4,14 +4,14 @@
 ## Package description
 
 ### Prior to step A
-#### For Moodle 3.9 and 3.11
-* theme_recit2-v2.2.6-stable.zip
-* format_recit-v2.2.1-stable.zip
-* mod_questionnaire-v3.11.1-recit.zip
-#### For Moodle 4.1
-* theme_recit2-v3.0.0-beta.zip
-* format_recit-v3.0.0-beta.zip
-* mod_questionnaire-v4.0.0-recit-beta.zip
+> #### For Moodle 3.9 and 3.11
+> * theme_recit2-v2.2.6-stable.zip
+> * format_recit-v2.2.1-stable.zip
+> * mod_questionnaire-v3.11.1-recit.zip
+> #### For Moodle 4.1
+> * theme_recit2-v3.0.0-beta.zip
+> * format_recit-v3.0.0-beta.zip
+> * mod_questionnaire-v4.0.0-recit-beta.zip
 ### Step A (All Moodle versions)
 * atto_reciteditor-v1.18.1-stable.zip (available at moodle.org)
 * atto_recittakepicture-v1.16.1-stable.zip (available at moodle.org)
