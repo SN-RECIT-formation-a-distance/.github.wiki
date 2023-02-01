@@ -8,13 +8,13 @@
 > * theme_recit2-v2.2.6-stable.zip
 > * format_recit-v2.2.1-stable.zip _(requirement : theme_recit2)_
 > * mod_questionnaire-v3.11.1-recit.zip _(branch of mod_questionnaire)_
-> * [theme_recit_anglais-v2.0.1-stable](https://github.com/SN-RECIT-formation-a-distance/recitfad-moodle-plugin-theme-recit-anglais/releases)
-> * [theme_recit_art-v2.0.1-stable](https://github.com/SN-RECIT-formation-a-distance/recitfad-moodle-plugin-theme-recit-art/releases)
-> * [theme_recit_francais-v2.0.1-stable](https://github.com/SN-RECIT-formation-a-distance/recitfad-moodle-plugin-theme-recit-francais/releases)
-> * [theme_recit_histoire-v2.0.1-stable](https://github.com/SN-RECIT-formation-a-distance/recitfad-moodle-plugin-theme-recit-histoire/releases)
-> * [theme_recit_mathematique-v2.0.1-stable](https://github.com/SN-RECIT-formation-a-distance/recitfas-moodle-plugin-theme-recit-mathematique/releases)
-> * [theme_recit_science-v2.0.1-stable](https://github.com/SN-RECIT-formation-a-distance/recitfad-moodle-plugin-theme-recit-science/releases)
-> * [theme_recitlegacy-v1.1.1-stable](https://github.com/SN-RECIT-formation-a-distance/mp-theme-recit-legacy/releases)
+> * theme_recit_anglais-v2.0.1-stable
+> * theme_recit_art-v2.0.1-stable
+> * theme_recit_francais-v2.0.1-stable
+> * theme_recit_histoire-v2.0.1-stable
+> * theme_recit_mathematique-v2.0.1-stable
+> * theme_recit_science-v2.0.1-stable
+> * theme_recitlegacy-v1.1.1-stable
 > #### For Moodle 4.1
 > * theme_recit2-v3.0.0-beta.zip
 > * format_recit-v3.0.0-beta.zip _(requirement : theme_recit2)_
