@@ -17,7 +17,7 @@
 * atto_recittakepicture-v1.16.1-stable.zip (available at moodle.org)
 * filter_recitactivity-v1.17.1-stable.zip
 * local_recitworkplan-v1.1.3-stable.zip
-* mod_recitcahiertraces-v2.2.1-beta.zip _Updated 2023-02-01_
+* mod_recitcahiertraces-v2.2.1-beta.zip
 
 ### Step B (All Moodle versions)
 * atto_recitautolink-v1.17.1-stable.zip
