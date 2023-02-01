@@ -8,10 +8,24 @@
 > * theme_recit2-v2.2.6-stable.zip
 > * format_recit-v2.2.1-stable.zip _(requirement : theme_recit2)_
 > * mod_questionnaire-v3.11.1-recit.zip _(branch of mod_questionnaire)_
+> * [theme_recit_anglais-v2.0.1-stable](https://github.com/SN-RECIT-formation-a-distance/recitfad-moodle-plugin-theme-recit-anglais/releases)
+> * [theme_recit_art-v2.0.1-stable](https://github.com/SN-RECIT-formation-a-distance/recitfad-moodle-plugin-theme-recit-art/releases)
+> * [theme_recit_francais-v2.0.1-stable](https://github.com/SN-RECIT-formation-a-distance/recitfad-moodle-plugin-theme-recit-francais/releases)
+> * [theme_recit_histoire-v2.0.1-stable](https://github.com/SN-RECIT-formation-a-distance/recitfad-moodle-plugin-theme-recit-histoire/releases)
+> * [theme_recit_mathematique-v2.0.1-stable](https://github.com/SN-RECIT-formation-a-distance/recitfas-moodle-plugin-theme-recit-mathematique/releases)
+> * [theme_recit_science-v2.0.1-stable](https://github.com/SN-RECIT-formation-a-distance/recitfad-moodle-plugin-theme-recit-science/releases)
+> * [theme_recitlegacy-v1.1.1-stable](https://github.com/SN-RECIT-formation-a-distance/mp-theme-recit-legacy/releases)
 > #### For Moodle 4.1
 > * theme_recit2-v3.0.0-beta.zip
 > * format_recit-v3.0.0-beta.zip _(requirement : theme_recit2)_
 > * mod_questionnaire-v4.0.0-recit-beta.zip _(branch of mod_questionnaire)_
+> * theme_recit_anglais-v2.1.1-stable.zip _(requirement : theme_recit2)_
+> * theme_recit_art-v2.1.1-stable.zip _(requirement : theme_recit2)_
+> * theme_recit_francais-v2.1.1-stable.zip _(requirement : theme_recit2)_
+> * theme_recit_histoire-v2.1.1-stable.zip _(requirement : theme_recit2)_
+> * theme_recit_mathematique-v2.1.1-stable.zip _(requirement : theme_recit2)_
+> * theme_recit_science-v2.1.1-stable.zip _(requirement : theme_recit2)_
+> * theme_recitlegacy-v1.2.1-stable.zip _(requirement : theme_recit2)_
 ### Step A (For Moodle 3.9 - 3.11 - 4.1)
 * atto_reciteditor-v1.18.1-stable.zip (available at moodle.org)
 * atto_recittakepicture-v1.16.1-stable.zip (available at moodle.org)
@@ -27,13 +41,6 @@
 * local_recitdashboard-v1.17.2-stable.zip 
 * mod_tab-v1.16.1-stable.zip _(branch of mod_tab)_
 * qtype_numericalrecit-v1.16.1-stable.zip _(requirement : atto_recittakepicture)_
-* theme_recit_anglais-v2.1.1-stable.zip _(requirement : theme_recit2)_
-* theme_recit_art-v2.1.1-stable.zip _(requirement : theme_recit2)_
-* theme_recit_francais-v2.1.1-stable.zip _(requirement : theme_recit2)_
-* theme_recit_histoire-v2.1.1-stable.zip _(requirement : theme_recit2)_
-* theme_recit_mathematique-v2.1.1-stable.zip _(requirement : theme_recit2)_
-* theme_recit_science-v2.1.1-stable.zip _(requirement : theme_recit2)_
-* theme_recitlegacy-v1.2.1-stable.zip _(requirement : theme_recit2)_
 * ***block_recitdiagtagquestion (Not used - uninstall)***
 * ***availability_recittagrate (Not used - uninstall)***
 
