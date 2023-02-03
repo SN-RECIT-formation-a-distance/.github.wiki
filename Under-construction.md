@@ -1,12 +1,12 @@
 [](https://avatars.githubusercontent.com/u/59286256?s=200&v=4)
-# Our latest package is available online for Moodle 3.9, 3.11 and 4.1: [plugins_recit_1_fevrier_2023.zip](https://github.com/SN-RECIT-formation-a-distance/.github/blob/main/wiki/releases/plugins_recit_1_fevrier_2023.zip)
+# Our latest package is available online for Moodle 3.9, 3.11 and 4.1: [plugins_recit_3_fevrier_2023.zip](https://github.com/SN-RECIT-formation-a-distance/.github/blob/main/wiki/releases/plugins_recit_3_fevrier_2023.zip)
 
 ## Package description
 
 ### Prior to step A
 > #### For Moodle 3.9 and 3.11
-> * theme_recit2-v2.2.6-stable.zip
-> * format_recit-v2.2.1-stable.zip _(requirement : theme_recit2)_
+> * theme_recit2-v2.2.7-stable.zip
+> * format_recit-v2.2.2-stable.zip _(requirement : theme_recit2)_
 > * mod_questionnaire-v3.11.1-recit.zip _(branch of mod_questionnaire)_
 > * theme_recit_anglais-v2.0.1-stable _(requirement : theme_recit2)_
 > * theme_recit_art-v2.0.1-stable _(requirement : theme_recit2)_
