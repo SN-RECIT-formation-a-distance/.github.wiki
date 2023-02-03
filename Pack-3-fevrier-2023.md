@@ -43,6 +43,7 @@
 * qtype_numericalrecit-v1.16.1-stable.zip _(requirement : atto_recittakepicture)_
 * ***block_recitdiagtagquestion (Not used - uninstall)***
 * ***availability_recittagrate (Not used - uninstall)***
+* ***local_recitcommon (Not used - uninstall)***
 
 
 # Update from V1 version? Download and install the migration pack : [migration_pack.zip](https://github.com/SN-RECIT-formation-a-distance/.github/blob/main/wiki/releases/migration_pack.zip)
