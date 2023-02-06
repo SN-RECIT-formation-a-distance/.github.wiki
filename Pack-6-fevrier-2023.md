@@ -5,7 +5,7 @@
 
 ### Prior to step A
 > #### For Moodle 3.9 and 3.11
-> * theme_recit2-v2.2.7-stable.zip
+> * theme_recit2-v2.2.8-stable.zip
 > * format_recit-v2.2.2-stable.zip _(requirement : theme_recit2)_
 > * mod_questionnaire-v3.11.1-recit.zip _(branch of mod_questionnaire)_
 > * theme_recit_anglais-v2.0.1-stable _(requirement : theme_recit2)_
@@ -16,7 +16,7 @@
 > * theme_recit_science-v2.0.1-stable _(requirement : theme_recit2)_
 > * theme_recitlegacy-v1.1.1-stable _(requirement : theme_recit2)_ 
 > #### For Moodle 4.1
-> * theme_recit2-v3.0.0-beta.zip
+> * theme_recit2-v3.0.1-beta.zip
 > * format_recit-v3.0.0-beta.zip _(requirement : theme_recit2)_
 > * mod_questionnaire-v4.0.0-recit-beta.zip _(branch of mod_questionnaire)_
 > * theme_recit_anglais-v2.1.1-stable.zip _(requirement : theme_recit2)_
