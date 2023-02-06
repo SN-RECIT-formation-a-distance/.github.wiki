@@ -4,7 +4,7 @@
 
 ## Package description
 
-### Prior to step A
+### Step A
 > #### For Moodle 3.9 and 3.11
 > * theme_recit2-v2.2.8-stable.zip
 > * format_recit-v2.2.2-stable.zip _(requirement : theme_recit2)_
@@ -27,14 +27,14 @@
 > * theme_recit_mathematique-v2.1.1-stable.zip _(requirement : theme_recit2)_
 > * theme_recit_science-v2.1.1-stable.zip _(requirement : theme_recit2)_
 > * theme_recitlegacy-v1.2.1-stable.zip _(requirement : theme_recit2)_
-### Step A (For Moodle 3.9 - 3.11 - 4.1)
+### Step B (For Moodle 3.9 - 3.11 - 4.1)
 * atto_reciteditor-v1.18.1-stable.zip (available at moodle.org)
 * atto_recittakepicture-v1.16.1-stable.zip (available at moodle.org)
 * filter_recitactivity-v1.17.1-stable.zip
 * local_recitworkplan-v1.1.3-stable.zip
 * mod_recitcahiertraces-v2.2.1-beta.zip
 
-### Step B (For Moodle 3.9 - 3.11 - 4.1)
+### Step C (For Moodle 3.9 - 3.11 - 4.1)
 * atto_circuit-v1.16.1-stable.zip
 * atto_recitautolink-v1.17.1-stable.zip _(requirement : filter_recitactivity)_
 * block_recitworkplan-v1.1.1-stable.zip _(requirement : local_recitworkplan)_
