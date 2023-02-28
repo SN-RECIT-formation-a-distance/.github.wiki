@@ -1,0 +1,22 @@
+## Étapes à suivre
+
+### Copie de sécurité
+1. Faire une copie de sécurité de votre serveur
+
+### Préparation du serveur
+1. S'assurer que la dernière version du pack plugins du RÉCIT est installée sur le serveur
+2. Installer le pack de migration et lancer l'utilitaire de migration (migrer les données thème/format/cahier traces) en suivant la [procédure](https://github.com/SN-RECIT-formation-a-distance/.github/wiki/Proc%C3%A9dure-de-migration-vers-V2)
+3. Valider que la migration a réussie en vérifiant un cours
+
+### Changement de branche
+1. Placer le serveur Moodle en maintenance (Admin => Serveur => Mode de maintenance)
+2. Appliquer temporairement le thème de site Boost (Admin => Présentation => Sélecteur de thème)
+3. Suivre les directives relatives au changement de branche vers [Moodle 4.1[(https://docs.moodle.org/401/en/Git_for_Administrators)
+4. Une fois le serveur redémarré, accéder au serveur Moodle afin de terminer le cycle d'installation dans l'interface Moodle
+5. Installer les plugins requis pour la branche 4.1 (Plugins du RÉCIT, version 4.1)
+6. Restaurer le thème de site RÉCIT Legacy (Admin => Présentation => Sélecteur de thème)
+7. Valider l'installation en activant la console de déboguage et les message d'erreur (Admin => Développement=> Déboguage)
+8. Confirmer le bon fonctionnement des cours et désactiver la console de déboguage
+
+
+
