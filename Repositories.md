@@ -22,10 +22,10 @@
 * [mod_tab](https://github.com/SN-RECIT-formation-a-distance/moodle-mod_tab/releases)
 
 Upgrade pack (Migration from RÉCITV1  to RÉCITV2)
-* [admintool_recitmigrator](https://github.com/SN-RECIT-formation-a-distance/moodle-admintool_recitmigrator/releases) (run the migration tool)
 * [theme_recit](https://github.com/SN-RECIT-formation-a-distance/moodle-theme_recit/releases/tag/v1.15.1) V1 theme for Moodle 3.*
 * [format_recit](https://github.com/SN-RECIT-formation-a-distance/moodle-format_recit/releases/tag/v1.15.1) V1 format for Moodle 3.*
 * [mod_recitcahiercanada](https://github.com/SN-RECIT-formation-a-distance/moodle-mod_recitcahiertraces/releases/tag/v1.15.0) V1 format for Moodle 3.*
+* [admintool_recitmigrator](https://github.com/SN-RECIT-formation-a-distance/moodle-admintool_recitmigrator/releases) (run the migration tool after installation)
 
 All plugins (upgrade pack) must be uninstalled before Moodle 4.1 installation (not compatible with Moodle 4.1)
 
