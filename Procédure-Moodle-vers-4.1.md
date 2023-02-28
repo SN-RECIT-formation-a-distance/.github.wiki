@@ -24,7 +24,7 @@
 3. Suivre les directives relatives au changement de branche vers [Moodle 4.1[(https://docs.moodle.org/401/en/Git_for_Administrators)
 4. Une fois le serveur redémarré, accéder au serveur Moodle afin de terminer le cycle d'installation dans l'interface Moodle
 5. Installer les plugins requis pour la branche 4.1 (Plugins du RÉCIT, version 4.1)
-6. Restaurer le thème de site RÉCIT Legacy (Admin => Présentation => Sélecteur de thème)
+6. Restaurer le thème de site RÉCIT Legacy, un thème enfant de RÉCIT V2 (Admin => Présentation => Sélecteur de thème)
 7. Valider l'installation en activant la console de déboguage et les message d'erreur (Admin => Développement=> Déboguage)
 8. Confirmer le bon fonctionnement des cours et désactiver la console de déboguage
 
