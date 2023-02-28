@@ -50,6 +50,7 @@ Effectuer les changements requis
 Admin => RÉCIT Migrate
 Successivement, démarrer la migration
 ![Récit Migrate](https://github.com/SN-RECIT-formation-a-distance/.github/blob/main/wiki/recitmigrator/05_migrate.jpg?raw=true)
+![Récit Migrate](https://github.com/SN-RECIT-formation-a-distance/.github/blob/main/wiki/recitmigrator/migration_vvveb.jpg?raw=true)
 
 ***
 # Les étapes suivantes s'adressent aux enseignants/concepteurs de cours qui utilisent le format de cours «Tuiles»
