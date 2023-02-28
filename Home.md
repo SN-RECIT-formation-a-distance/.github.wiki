@@ -51,4 +51,4 @@
 
 ### Instructions (french version)
 * ***[Procédure d'installation du plan de travail](https://github.com/SN-RECIT-formation-a-distance/.github/wiki/Prod%C3%A9dure-d'installation-du-plan-de-travail)***
-* ***[Procédure de migration vers V2](https://github.com/SN-RECIT-formation-a-distance/.github/wiki/Proc%C3%A9dure-de-migration-vers-V2)***
+* ***[Procédure de migration vers V2](https://github.com/SN-RECIT-formation-a-distance/.github/wiki/Proc%C3%A9dure-de-migration-vers-V2)*** _updated 20feb 2023_
