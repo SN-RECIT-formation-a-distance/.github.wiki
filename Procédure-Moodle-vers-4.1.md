@@ -10,7 +10,7 @@
 4. Désinstaller tous les plugins obsolètes ainsi que ceux qui ne sont plus requis
 * block_recitdiagtagquestion (uninstall)
 * availability_recittagrate (uninstall)
-* local_recitcommon (uninstall)
+* local_recitcommon (uninstall) `Le pack RÉCIT du 6 février ou plus récent doit être installé pour suppimer les dépendances à recitcommon`
 * atto_vvvebjs (uninstall)
 * theme_recitv1.15.1 theme for Moodle 3.* (uninstall)
 * format_recitv1.15.1 format for Moodle 3.* (uninstall)
