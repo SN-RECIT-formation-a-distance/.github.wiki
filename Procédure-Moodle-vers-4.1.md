@@ -7,6 +7,11 @@
 1. S'assurer que la dernière version du pack plugins du RÉCIT est installée sur le serveur
 2. Installer le pack de migration et lancer l'utilitaire de migration (migrer les données thème/format/cahier traces) en suivant la [procédure de migration de V1 vers V2](https://github.com/SN-RECIT-formation-a-distance/.github/wiki/Proc%C3%A9dure-de-migration-de-V1-vers-V2)
 3. Valider que la migration a réussie en vérifiant un cours
+4. Désinstaller tous les plugins obsolètes
+* block_recitdiagtagquestion (uninstall)
+* availability_recittagrate (uninstall)
+* local_recitcommon (uninstall)
+* atto_vvvebjs (uninstall)
 
 ### Changement de branche vers Moodle 4.1
 1. Placer le serveur Moodle en maintenance (Admin => Serveur => Mode de maintenance)
