@@ -1,5 +1,5 @@
 [](https://avatars.githubusercontent.com/u/59286256?s=200&v=4)
-# Our latest package is available online for Moodle 3.9, 3.11 and 4.1
+# Latest package for Moodle 3.9, 3.11 and 4.1
 ## Download : [plugins_recit_28_fevrier_2023.zip](https://github.com/SN-RECIT-formation-a-distance/.github/blob/main/wiki/releases/plugins_recit_28_fevrier_2023.zip)
 
 ## Package description
