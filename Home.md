@@ -50,5 +50,4 @@
 ## Update from V1 version? Download and install the migration pack : [migration_pack.zip](https://github.com/SN-RECIT-formation-a-distance/.github/blob/main/wiki/releases/migration_pack.zip) _updated feb 28 2023_
 
 ### Instructions (french version)
-* ***[Procédure d'installation du plan de travail](https://github.com/SN-RECIT-formation-a-distance/.github/wiki/Prod%C3%A9dure-d'installation-du-plan-de-travail)***
-* ***[Procédure de migration vers V2](https://github.com/SN-RECIT-formation-a-distance/.github/wiki/Proc%C3%A9dure-de-migration-vers-V2)*** 
+* ***[Procédure de migration de V1 vers V2](https://github.com/SN-RECIT-formation-a-distance/.github/wiki/Proc%C3%A9dure-de-migration-de-V1-vers-V2)*** 
