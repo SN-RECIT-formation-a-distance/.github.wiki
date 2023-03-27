@@ -16,7 +16,7 @@
 * atto_vvvebjs (uninstall)
 * theme_recitv1.15.1 theme for Moodle 3.* (uninstall)
 * format_recitv1.15.1 format for Moodle 3.* (uninstall)
-* admintool_recitmigrator (uninstall)
+* tool_recitmigrator (uninstall)
 
 ### Changement de branche vers Moodle 4.1
 1. Placer le serveur Moodle en maintenance (Admin => Serveur => Mode de maintenance)
