@@ -7,7 +7,7 @@
 ### Step A
 > #### For Moodle 3.9 and 3.11
 > * theme_recit2-v2.2.8-stable.zip
-> * format_recit-v2.2.2-stable.zip _(requirement : theme_recit2)_
+> * format_recit-v2.2.3-stable.zip _(requirement : theme_recit2) new version_
 > * mod_questionnaire-v3.11.1-recit.zip _(branch of mod_questionnaire)_
 > * theme_recit_anglais-v2.0.1-stable _(requirement : theme_recit2)_
 > * theme_recit_art-v2.0.1-stable _(requirement : theme_recit2)_
@@ -17,8 +17,8 @@
 > * theme_recit_science-v2.0.1-stable _(requirement : theme_recit2)_
 > * theme_recitlegacy-v1.1.1-stable _(requirement : theme_recit2)_ 
 > #### For Moodle 4.1
-> * theme_recit2-v3.0.2-beta.zip
-> * format_recit-v3.0.1-beta.zip _(requirement : theme_recit2)_
+> * theme_recit2-v3.0.3-beta.zip _new version_
+> * format_recit-v3.0.2-beta.zip _(requirement : theme_recit2) new version_
 > * mod_questionnaire-v4.0.0-recit-beta.zip _(branch of mod_questionnaire)_
 > * theme_recit_anglais-v2.1.1-stable.zip _(requirement : theme_recit2)_
 > * theme_recit_art-v2.1.1-stable.zip _(requirement : theme_recit2)_
@@ -36,7 +36,7 @@
 
 ### Step C (For Moodle 3.9 - 3.11 - 4.1)
 * atto_circuit-v1.16.1-stable.zip
-* atto_recitautolink-v1.17.2-stable.zip _(requirement : filter_recitactivity)_
+* atto_recitautolink-v1.17.3-stable.zip _(requirement : filter_recitactivity) new version_
 * block_recitworkplan-v1.1.1-stable.zip _(requirement : local_recitworkplan)_
 * filter_recitcahiertraces-v2.1.0-beta.zip _(requirement : mod_recitcahiertraces)_
 * local_recitdashboard-v1.17.3-stable.zip 
