@@ -1,13 +1,13 @@
 [](https://avatars.githubusercontent.com/u/59286256?s=200&v=4)
 # Latest package for Moodle 3.9, 3.11 and 4.1
-## Download : [plugins_recit_27_mars_2023.zip](https://github.com/SN-RECIT-formation-a-distance/.github/blob/main/wiki/releases/plugins_recit_27_mars_2023.zip)
+## Download : [plugins_recit_17_avril_2023.zip](https://github.com/SN-RECIT-formation-a-distance/.github/blob/main/wiki/releases/plugins_recit_17_avril_2023.zip)
 
 ## Package description
 
 ### Step A
 > #### For Moodle 3.9 and 3.11
 > * theme_recit2-v2.2.8-stable.zip
-> * format_recit-v2.2.3-stable.zip _(requirement : theme_recit2)_ `27 mars`
+> * format_recit-v2.2.4-stable.zip _(requirement : theme_recit2)_ `17 avril`
 > * mod_questionnaire-v3.11.1-recit.zip _(branch of mod_questionnaire)_
 > * theme_recit_anglais-v2.0.1-stable _(requirement : theme_recit2)_
 > * theme_recit_art-v2.0.1-stable _(requirement : theme_recit2)_
@@ -18,7 +18,7 @@
 > * theme_recitlegacy-v1.1.1-stable _(requirement : theme_recit2)_ 
 > #### For Moodle 4.1
 > * theme_recit2-v3.0.3-beta.zip `27 mars`
-> * format_recit-v3.0.2-beta.zip _(requirement : theme_recit2)_ `27 mars`
+> * format_recit-v3.0.3-beta.zip _(requirement : theme_recit2)_ `17 avril`
 > * mod_questionnaire-v4.0.0-recit-beta.zip _(branch of mod_questionnaire)_
 > * theme_recit_anglais-v2.1.1-stable.zip _(requirement : theme_recit2)_
 > * theme_recit_art-v2.1.1-stable.zip _(requirement : theme_recit2)_
