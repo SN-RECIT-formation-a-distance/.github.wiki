@@ -21,6 +21,8 @@
 * [mod_questionnaire](https://github.com/SN-RECIT-formation-a-distance/moodle-mod_questionnaire/releases)
 * [mod_tab](https://github.com/SN-RECIT-formation-a-distance/moodle-mod_tab/releases)
 * [Activité tour 360](https://github.com/SN-RECIT-formation-a-distance/moodle-mod_recit360tours/releases) `En mise à l'essai`
+* [moodle-tool_htmlbootstrapeditor](https://github.com/SN-RECIT-formation-a-distance/moodle-tool_htmlbootstrapeditor/releases) `En mise à l'essai`
+* [[moodle-atto_htmlbootstrapeditor](https://github.com/SN-RECIT-formation-a-distance/moodle-atto_htmlbootstrapeditor/releases) `En mise à l'essai`
 
 Upgrade pack (Migration from RÉCIT_V1  to RÉCIT_V2)
 * [theme_recit](https://github.com/SN-RECIT-formation-a-distance/moodle-theme_recit/releases/tag/v1.15.1) V1 theme for Moodle 3.*
