@@ -4,7 +4,7 @@ Le plugin “[atto_reciteditor](https://github.com/SN-RECIT-formation-a-distance
 
 Procédure d’installation
 
-**Récupérer la clé API Pixabay**
+**Récupérer la clé API Pixabay existante**
 
 1. Récupérer votre clé API Pixabay Admin=> Plugins => Éditeur HTML Bootstrap
 
