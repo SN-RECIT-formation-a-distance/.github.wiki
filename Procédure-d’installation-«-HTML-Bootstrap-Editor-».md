@@ -1,3 +1,5 @@
+Cette procédure s'adresse à ceux qui utilisent présentement le plugin «atto_reciteditor» (contexte de mise à niveau).
+ 
 Le plugin “[atto_reciteditor](https://github.com/SN-RECIT-formation-a-distance/mp-atto-reciteditor/releases)” est remplacé par  “[moodle-tool_htmlbootstrapeditor](https://github.com/SN-RECIT-formation-a-distance/moodle-tool_htmlbootstrapeditor/releases)” et “[moodle-atto_htmlbootstrapeditor](https://github.com/SN-RECIT-formation-a-distance/moodle-atto_htmlbootstrapeditor/releases) ”. Ces changements n’ont d’impact que pour les administrateurs Moodle. Nous avons apporté ces changements en raison de l’arrivée prochaine de Tiny MCE. Le plugins est maintenant divisé en 2 parties. La principale partie “moodle-tool” contient le plugin alors que “moodle-atto” est l’extension permettant l’intégration de l’éditeur à l’intérieur de la barre Atto. Lors de l’installation, les gabarits (créés à partir de atto_reciteditor) de chaque utilisateur seront migrés à l’intérieur du nouveau plugin. L’interface utilisateur demeure inchangée, mis à part quelques améliorations apportées au plugin.
 
 Procédure d’installation
