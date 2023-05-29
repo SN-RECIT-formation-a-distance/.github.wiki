@@ -47,6 +47,9 @@ Effectuer les changements requis
 ***
 
 ## Étape 5 : 
+# `La migration du cahier des traces V1 vers V2 n'est possible qu'avec la version v2.2.1`
+[https://github.com/SN-RECIT-formation-a-distance/moodle-mod_recitcahiertraces/releases/tag/v2.2.0-beta](https://github.com/SN-RECIT-formation-a-distance/moodle-mod_recitcahiertraces/releases/tag/v2.2.0-beta) 
+
 Admin => RÉCIT Migrate
 Successivement, démarrer la migration
 ![Récit Migrate](https://github.com/SN-RECIT-formation-a-distance/.github/blob/main/wiki/recitmigrator/05_migrate.jpg?raw=true)
