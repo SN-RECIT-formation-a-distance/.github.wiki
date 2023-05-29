@@ -15,7 +15,7 @@
 * local_recitcommon (uninstall) `Le pack RÉCIT du 6 février ou plus récent doit être installé pour suppimer les dépendances à recitcommon`
 * atto_vvvebjs (uninstall)
 * theme_recitv1.15.1 theme for Moodle 3.* (uninstall)
-* format_recitv1.15.1 format for Moodle 3.* (uninstall)
+* format_treetopics1.15.1 format for Moodle 3.* (uninstall)
 * tool_recitmigrator (uninstall)
 
 ### Changement de branche vers Moodle 4.1
