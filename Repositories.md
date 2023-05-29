@@ -10,13 +10,13 @@
 * [local_recitdashboard](https://github.com/SN-RECIT-formation-a-distance/mp-local-recitdashboard/releases)
 * [mod_recitcahiertraces](https://github.com/SN-RECIT-formation-a-distance/mp-mod-recitcahiertraces/releases)
 * [filter_recitcahiertraces](https://github.com/SN-RECIT-formation-a-distance/mp-filter-recitcahiertraces/releases)
-* [theme_recit_anglais](https://github.com/SN-RECIT-formation-a-distance/recitfad-moodle-plugin-theme-recit-anglais/releases)
-* [theme_recit_art](https://github.com/SN-RECIT-formation-a-distance/recitfad-moodle-plugin-theme-recit-art/releases)
-* [theme_recit_francais](https://github.com/SN-RECIT-formation-a-distance/recitfad-moodle-plugin-theme-recit-francais/releases)
-* [theme_recit_histoire](https://github.com/SN-RECIT-formation-a-distance/recitfad-moodle-plugin-theme-recit-histoire/releases)
-* [theme_recit_mathematique](https://github.com/SN-RECIT-formation-a-distance/recitfas-moodle-plugin-theme-recit-mathematique/releases)
-* [theme_recit_science](https://github.com/SN-RECIT-formation-a-distance/recitfad-moodle-plugin-theme-recit-science/releases)
-* [theme_recitlegacy](https://github.com/SN-RECIT-formation-a-distance/mp-theme-recit-legacy/releases)
+* [theme_recit_anglais](https://github.com/SN-RECIT-formation-a-distance/recitfad-moodle-plugin-theme-recit-anglais/releases) `Child theme`
+* [theme_recit_art](https://github.com/SN-RECIT-formation-a-distance/recitfad-moodle-plugin-theme-recit-art/releases)`Child theme`
+* [theme_recit_francais](https://github.com/SN-RECIT-formation-a-distance/recitfad-moodle-plugin-theme-recit-francais/releases) `Child theme`
+* [theme_recit_histoire](https://github.com/SN-RECIT-formation-a-distance/recitfad-moodle-plugin-theme-recit-histoire/releases) `Child theme`
+* [theme_recit_mathematique](https://github.com/SN-RECIT-formation-a-distance/recitfas-moodle-plugin-theme-recit-mathematique/releases) `Child theme`
+* [theme_recit_science](https://github.com/SN-RECIT-formation-a-distance/recitfad-moodle-plugin-theme-recit-science/releases) `Child theme`
+* [theme_recitlegacy](https://github.com/SN-RECIT-formation-a-distance/mp-theme-recit-legacy/releases) `Child theme`
 * [atto_circuit](https://github.com/SN-RECIT-formation-a-distance/mp-atto-recitcircuit/releases)
 * [mod_tab](https://github.com/SN-RECIT-formation-a-distance/moodle-mod_tab/releases)
 * [Activité tour 360](https://github.com/SN-RECIT-formation-a-distance/moodle-mod_recit360tours/releases) `En mise à l'essai`
