@@ -17,6 +17,8 @@
 * [theme_recit_mathematique](https://github.com/SN-RECIT-formation-a-distance/recitfas-moodle-plugin-theme-recit-mathematique/releases) `Child theme`
 * [theme_recit_science](https://github.com/SN-RECIT-formation-a-distance/recitfad-moodle-plugin-theme-recit-science/releases) `Child theme`
 * [theme_recitlegacy](https://github.com/SN-RECIT-formation-a-distance/mp-theme-recit-legacy/releases) `Child theme`
+* [theme_recitfp](https://github.com/SN-RECIT-formation-a-distance/moodle-theme_recitfp/releases) `Optional child theme`
+* [theme_recitsae](https://github.com/SN-RECIT-formation-a-distance/moodle-theme_recitsae/releases) `Optional child theme`
 * [atto_circuit](https://github.com/SN-RECIT-formation-a-distance/mp-atto-recitcircuit/releases)
 * [mod_tab](https://github.com/SN-RECIT-formation-a-distance/moodle-mod_tab/releases)
 * [Activité tour 360](https://github.com/SN-RECIT-formation-a-distance/moodle-mod_recit360tours/releases) `En mise à l'essai`
