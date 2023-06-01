@@ -25,15 +25,13 @@
 * [moodle-tool_htmlbootstrapeditor](https://github.com/SN-RECIT-formation-a-distance/moodle-tool_htmlbootstrapeditor/releases) `En mise à l'essai`
 * [moodle-atto_htmlbootstrapeditor](https://github.com/SN-RECIT-formation-a-distance/moodle-atto_htmlbootstrapeditor/releases) `En mise à l'essai`
 
-Upgrade pack (Migration from RÉCIT_V1  to RÉCIT_V2)
-* [theme_recit](https://github.com/SN-RECIT-formation-a-distance/moodle-theme_recit/releases/tag/v1.15.1) V1 theme for Moodle 3.*
-* [format_recit](https://github.com/SN-RECIT-formation-a-distance/moodle-format_recit/releases/tag/v1.15.1) V1 format for Moodle 3.*
-* [mod_recitcahiercanada](https://github.com/SN-RECIT-formation-a-distance/moodle-mod_recitcahiertraces/releases/tag/v1.15.0) V1 format for Moodle 3.*
-* [admintool_recitmigrator](https://github.com/SN-RECIT-formation-a-distance/moodle-admintool_recitmigrator/releases) (run the migration tool after installation)
-
-All plugins (upgrade pack) must be uninstalled before Moodle 4.1 installation (not compatible with Moodle 4.1)
 
 Deprecated plugins
+* ***mod_recitcahiercanada (uninstall)*** `validate migration before uninstall`
+* ***filter_recitcahiercanada (uninstall)***
+* ***theme_recit (uninstall)***
+* ***fomat_treetopics (uninstall)***
+* ***tool_recitmigrator (uninstall)***
 * ***block_recitdiagtagquestion (uninstall)***
 * ***availability_recittagrate (uninstall)***
 * ***local_recitcommon (uninstall)***
