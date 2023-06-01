@@ -11,7 +11,7 @@
 * [mod_recitcahiertraces](https://github.com/SN-RECIT-formation-a-distance/mp-mod-recitcahiertraces/releases)
 * [filter_recitcahiertraces](https://github.com/SN-RECIT-formation-a-distance/mp-filter-recitcahiertraces/releases)
 * [theme_recit_anglais](https://github.com/SN-RECIT-formation-a-distance/recitfad-moodle-plugin-theme-recit-anglais/releases) `Child theme`
-* [theme_recit_art](https://github.com/SN-RECIT-formation-a-distance/recitfad-moodle-plugin-theme-recit-art/releases)`Child theme`
+* [theme_recit_art](https://github.com/SN-RECIT-formation-a-distance/recitfad-moodle-plugin-theme-recit-art/releases) `Child theme`
 * [theme_recit_francais](https://github.com/SN-RECIT-formation-a-distance/recitfad-moodle-plugin-theme-recit-francais/releases) `Child theme`
 * [theme_recit_histoire](https://github.com/SN-RECIT-formation-a-distance/recitfad-moodle-plugin-theme-recit-histoire/releases) `Child theme`
 * [theme_recit_mathematique](https://github.com/SN-RECIT-formation-a-distance/recitfas-moodle-plugin-theme-recit-mathematique/releases) `Child theme`
