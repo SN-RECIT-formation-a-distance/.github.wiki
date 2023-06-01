@@ -47,7 +47,7 @@
 * ***local_recitcommon (Not used - uninstall)***
 
 
-## Update from V1 version? Download and install the migration pack : [migration_pack.zip](https://github.com/SN-RECIT-formation-a-distance/.github/blob/main/wiki/releases/migration_pack.zip) _updated may 29 2023_
+## Update from V1 version? Download and install the migration pack : [migration_pack.zip](https://github.com/SN-RECIT-formation-a-distance/.github/blob/main/wiki/releases/migration_pack.zip) `for legacy versions`
 
 ### Instructions (french version)
 * ***[Procédure de migration de V1 vers V2](https://github.com/SN-RECIT-formation-a-distance/.github/wiki/Proc%C3%A9dure-de-migration-de-V1-vers-V2)*** 
