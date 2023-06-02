@@ -21,7 +21,7 @@
 * [theme_recitsae](https://github.com/SN-RECIT-formation-a-distance/moodle-theme_recitsae/releases) `Optional child theme`
 * [atto_circuit](https://github.com/SN-RECIT-formation-a-distance/mp-atto-recitcircuit/releases)
 * [mod_tab](https://github.com/SN-RECIT-formation-a-distance/moodle-mod_tab/releases)
-* [Activité tour 360](https://github.com/SN-RECIT-formation-a-distance/moodle-mod_recit360tours/releases) `En mise à l'essai`
+* [Activité tour 360](https://github.com/SN-RECIT-formation-a-distance/moodle-mod_recit360tours/releases)
 * [moodle-tool_htmlbootstrapeditor](https://github.com/SN-RECIT-formation-a-distance/moodle-tool_htmlbootstrapeditor/releases) `Replace atto_reciteditor`
 * [moodle-atto_htmlbootstrapeditor](https://github.com/SN-RECIT-formation-a-distance/moodle-atto_htmlbootstrapeditor/releases) `Replace atto_reciteditor`
 
