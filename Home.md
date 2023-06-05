@@ -5,15 +5,15 @@
 ## Package description
 
 ### Step A
-> * theme_recit2-v3.1.2-beta.zip
-> * format_recit-v3.1.1-beta.zip _(requirement : theme_recit2)_
-> * theme_recit_anglais-v2.1.1-stable.zip _(requirement : theme_recit2)_
-> * theme_recit_art-v2.1.1-stable.zip _(requirement : theme_recit2)_
-> * theme_recit_francais-v2.1.1-stable.zip _(requirement : theme_recit2)_
-> * theme_recit_histoire-v2.1.1-stable.zip _(requirement : theme_recit2)_
-> * theme_recit_mathematique-v2.1.1-stable.zip _(requirement : theme_recit2)_
-> * theme_recit_science-v2.1.1-stable.zip _(requirement : theme_recit2)_
-> * theme_recitlegacy-v1.2.1-stable.zip _(requirement : theme_recit2)_
+* theme_recit2-v3.1.2-beta.zip
+* format_recit-v3.1.1-beta.zip _(requirement : theme_recit2)_
+* theme_recit_anglais-v2.1.1-stable.zip _(requirement : theme_recit2)_
+* theme_recit_art-v2.1.1-stable.zip _(requirement : theme_recit2)_
+* theme_recit_francais-v2.1.1-stable.zip _(requirement : theme_recit2)_
+* theme_recit_histoire-v2.1.1-stable.zip _(requirement : theme_recit2)_
+* theme_recit_mathematique-v2.1.1-stable.zip _(requirement : theme_recit2)_
+* theme_recit_science-v2.1.1-stable.zip _(requirement : theme_recit2)_
+* theme_recitlegacy-v1.2.1-stable.zip _(requirement : theme_recit2)_
 
 ### Step B
 * atto_recittakepicture-v1.16.1-stable.zip (available at moodle.org)
