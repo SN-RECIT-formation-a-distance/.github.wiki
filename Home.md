@@ -1,25 +1,12 @@
 [](https://avatars.githubusercontent.com/u/59286256?s=200&v=4)
-# Latest package for Moodle 3.9, 3.11 and 4.1
-## Download : [plugins_recit_17_avril_2023.zip](https://github.com/SN-RECIT-formation-a-distance/.github/blob/main/wiki/releases/plugins_recit_17_avril_2023.zip)
+# Latest package for Moodle 4.1
+## Download : [plugins_recit_5_juin_2023.zip](https://github.com/SN-RECIT-formation-a-distance/.github/blob/main/wiki/releases/plugins_recit_5_juin_2023.zip)
 
 ## Package description
 
 ### Step A
-> #### For Moodle 3.9 and 3.11
-> * theme_recit2-v2.2.8-stable.zip
-> * format_recit-v2.2.4-stable.zip _(requirement : theme_recit2)_ `17 avril`
-> * mod_questionnaire-v3.11.1-recit.zip _(branch of mod_questionnaire)_
-> * theme_recit_anglais-v2.0.1-stable _(requirement : theme_recit2)_
-> * theme_recit_art-v2.0.1-stable _(requirement : theme_recit2)_
-> * theme_recit_francais-v2.0.1-stable _(requirement : theme_recit2)_
-> * theme_recit_histoire-v2.0.1-stable _(requirement : theme_recit2)_
-> * theme_recit_mathematique-v2.0.1-stable _(requirement : theme_recit2)_
-> * theme_recit_science-v2.0.1-stable _(requirement : theme_recit2)_
-> * theme_recitlegacy-v1.1.1-stable _(requirement : theme_recit2)_ 
-> #### For Moodle 4.1
-> * theme_recit2-v3.0.3-beta.zip `27 mars`
-> * format_recit-v3.0.3-beta.zip _(requirement : theme_recit2)_ `17 avril`
-> * mod_questionnaire-v4.0.0-recit-beta.zip _(branch of mod_questionnaire)_
+> * theme_recit2-v3.1.2-beta.zip
+> * format_recit-v3.1.1-beta.zip _(requirement : theme_recit2)_
 > * theme_recit_anglais-v2.1.1-stable.zip _(requirement : theme_recit2)_
 > * theme_recit_art-v2.1.1-stable.zip _(requirement : theme_recit2)_
 > * theme_recit_francais-v2.1.1-stable.zip _(requirement : theme_recit2)_
@@ -27,25 +14,26 @@
 > * theme_recit_mathematique-v2.1.1-stable.zip _(requirement : theme_recit2)_
 > * theme_recit_science-v2.1.1-stable.zip _(requirement : theme_recit2)_
 > * theme_recitlegacy-v1.2.1-stable.zip _(requirement : theme_recit2)_
-### Step B (For Moodle 3.9 - 3.11 - 4.1)
-* atto_reciteditor-v1.18.1-stable.zip (available at moodle.org)
-* atto_recittakepicture-v1.16.1-stable.zip (available at moodle.org)
-* filter_recitactivity-v1.17.2-stable.zip
-* local_recitworkplan-v1.1.3-stable.zip
-* mod_recitcahiertraces-v2.2.1-beta.zip
 
-### Step C (For Moodle 3.9 - 3.11 - 4.1)
+### Step B
+* atto_recittakepicture-v1.16.1-stable.zip (available at moodle.org)
+* filter_recitactivity-v1.17.4-stable.zip
+* local_recitworkplan-v1.3.7-stable.zip
+* mod_recit360tours-v1.0.2-beta.zip
+* mod_recitcahiertraces-v2.3.5-beta.zip
+
+### Step C
 * atto_circuit-v1.16.1-stable.zip
 * atto_recitautolink-v1.17.3-stable.zip _(requirement : filter_recitactivity)_ `27 mars`
 * block_recitworkplan-v1.1.1-stable.zip _(requirement : local_recitworkplan)_
-* filter_recitcahiertraces-v2.1.0-beta.zip _(requirement : mod_recitcahiertraces)_
-* local_recitdashboard-v1.17.3-stable.zip 
-* mod_tab-v1.16.1-stable.zip _(branch of mod_tab)_
-* qtype_numericalrecit-v1.16.1-stable.zip _(requirement : atto_recittakepicture)_
-* ***block_recitdiagtagquestion (Not used - uninstall)***
-* ***availability_recittagrate (Not used - uninstall)***
-* ***local_recitcommon (Not used - uninstall)***
+* filter_recitcahiertraces-v2.3.0-beta.zip _(requirement : mod_recitcahiertraces)_
+* local_recitdashboard-v1.17.6-stable.zip 
+* mod_tab-v1.16.2-stable.zip _(branch of mod_tab)_
+* qtype_numericalrecit-v1.16.2-stable.zip _(requirement : atto_recittakepicture)_
 
+### Step D
+* tool_htmlbootstrapeditor-v1.0.3-beta.zip
+* atto_htmlbootstrapeditor-v1.0.1-beta.zip
 
 ## Update from V1 version? Download and install the migration pack : [migration_pack.zip](https://github.com/SN-RECIT-formation-a-distance/.github/blob/main/wiki/releases/migration_pack.zip) `for legacy versions`
 
