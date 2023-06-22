@@ -23,7 +23,7 @@
 1. Placer le serveur Moodle en maintenance (Admin => Serveur => Mode de maintenance)
 2. Appliquer temporairement le thème de site Boost (Admin => Présentation => Sélecteur de thème)
    `Note : Au redémarrage, le thème RÉCIT V2 va causer un message d'erreur provisoire, le temps que le plugin soit mis à jour avec la branche 4.1. Il faut saisir l'url du serveur à nouveau.`
-3. Suivre les directives relatives au changement de branche vers [Moodle 4.1[(https://docs.moodle.org/401/en/Git_for_Administrators)
+3. Suivre les directives relatives au changement de branche vers [Moodle 4.1](https://docs.moodle.org/401/en/Git_for_Administrators)
 4. Une fois le serveur redémarré, accéder au serveur Moodle afin de terminer le cycle d'installation dans l'interface Moodle
 5. Installer les plugins requis pour la branche 4.1 (Plugins du RÉCIT, version 4.1)
 6. Restaurer le thème de site RÉCIT Legacy, un thème enfant de RÉCIT V2 (Admin => Présentation => Sélecteur de thème)
