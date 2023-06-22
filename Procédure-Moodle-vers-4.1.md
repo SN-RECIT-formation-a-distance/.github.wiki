@@ -12,7 +12,8 @@
 * availability_recittagrate (uninstall)
 * filter_recitcahiercanada (uninstall)
 * mod_recitcahiercanada v1.15.0 format for Moodle 3.* (uninstall)
-* local_recitcommon (uninstall) `Le pack RÉCIT du 6 février ou plus récent doit être installé pour suppimer les dépendances à recitcommon`
+* local_recitcommon (uninstall) `Le pack 6 février 2023 ou plus récent doit être installé pour suppimer les dépendances à recitcommon`
+[Pack RÉCIT du 6 février](https://github.com/SN-RECIT-formation-a-distance/.github/blob/main/wiki/releases/plugins_recit_6_fevrier_2023.zip)
 * atto_vvvebjs (uninstall)
 * theme_recitv1.15.1 theme for Moodle 3.* (uninstall)
 * format_treetopics1.15.1 format for Moodle 3.* (uninstall)
