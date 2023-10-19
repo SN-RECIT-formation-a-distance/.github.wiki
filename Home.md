@@ -25,7 +25,7 @@ Plugins maintained by [Centre de services scolaire Beauce-Etchemin](https://cssb
 
 ### Step C
 * atto_circuit-v1.16.1-stable.zip
-* atto_recitautolink-v1.17.3-stable.zip _(requirement : filter_recitactivity)_ `27 mars`
+* atto_recitautolink-v1.17.3-stable.zip _(requirement : filter_recitactivity)_ 
 * block_recitworkplan-v1.1.1-stable.zip _(requirement : local_recitworkplan)_
 * filter_recitcahiertraces-v2.3.1-stable.zip _(requirement : mod_recitcahiertraces)_
 * local_recitdashboard-v1.17.7-stable.zip 
