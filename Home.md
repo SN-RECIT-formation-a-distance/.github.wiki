@@ -6,8 +6,8 @@ Plugins maintained by [Centre de services scolaire Beauce-Etchemin](https://cssb
 ## Package description
 
 ### Step A
-* theme_recit2-v3.1.3-stable.zip
-* format_recit-v3.1.2-stable.zip _(requirement : theme_recit2)_
+* theme_recit2-v3.1.8-stable.zip
+* format_recit-v3.1.5-stable.zip _(requirement : theme_recit2)_
 * theme_recit_anglais-v2.1.1-stable.zip _(requirement : theme_recit2)_
 * theme_recit_art-v2.1.1-stable.zip _(requirement : theme_recit2)_
 * theme_recit_francais-v2.1.1-stable.zip _(requirement : theme_recit2)_
@@ -19,7 +19,7 @@ Plugins maintained by [Centre de services scolaire Beauce-Etchemin](https://cssb
 ### Step B
 * atto_recittakepicture-v1.16.1-stable.zip (available at moodle.org)
 * filter_recitactivity-v1.17.4-stable.zip
-* local_recitworkplan-v1.3.7-stable.zip
+* local_recitworkplan-v1.3.10-stable.zip
 * mod_recit360tours-v1.0.3-stable.zip
 * mod_recitcahiertraces-v2.3.6-stable.zip
 
@@ -28,12 +28,12 @@ Plugins maintained by [Centre de services scolaire Beauce-Etchemin](https://cssb
 * atto_recitautolink-v1.17.3-stable.zip _(requirement : filter_recitactivity)_ `27 mars`
 * block_recitworkplan-v1.1.1-stable.zip _(requirement : local_recitworkplan)_
 * filter_recitcahiertraces-v2.3.1-stable.zip _(requirement : mod_recitcahiertraces)_
-* local_recitdashboard-v1.17.6-stable.zip 
+* local_recitdashboard-v1.17.7-stable.zip 
 * mod_tab-v1.16.2-stable.zip _(branch of mod_tab)_
-* qtype_numericalrecit-v1.16.2-stable.zip _(requirement : atto_recittakepicture)_
+* qtype_numericalrecit-v1.16.3-stable.zip _(requirement : atto_recittakepicture)_
 
 ### Step D
-* tool_htmlbootstrapeditor-v1.0.4-stable.zip
+* tool_htmlbootstrapeditor-v1.0.6-stable.zip
 * atto_htmlbootstrapeditor-v1.0.2-stable.zip
 
 ## Update from V1 version (2021-2022)? 
