@@ -1,6 +1,6 @@
 [](https://avatars.githubusercontent.com/u/59286256?s=200&v=4)
 # Latest package for Moodle 4.1
-Plugins maintained by [Centre de services scolaires Beauce-Etchemin](https://cssbe.gouv.qc.ca)
+Plugins maintained by [Centre de services scolaire Beauce-Etchemin](https://cssbe.gouv.qc.ca)
 ## Download : [plugins_recit_20_juin_2023.zip](https://github.com/SN-RECIT-formation-a-distance/.github/blob/main/wiki/releases/plugins_recit_20_juin_2023.zip)
 ## [Procedure](https://github.com/SN-RECIT-formation-a-distance/.github/wiki/Proc%C3%A9dure-Moodle-vers-4.1) from 3.9-3.11 to 4.1
 ## Package description
