@@ -34,9 +34,4 @@ Plugins maintained by [Centre de services scolaire Beauce-Etchemin](https://cssb
 
 ### Step D
 * tool_htmlbootstrapeditor-v1.0.6-stable.zip
-* atto_htmlbootstrapeditor-v1.0.2-stable.zip
-
-## Update from V1 version (2021-2022)? 
-Download and install the migration pack : [migration_pack.zip](https://github.com/SN-RECIT-formation-a-distance/.github/blob/main/wiki/releases/migration_pack.zip) `for legacy versions`
-Instructions (french version)
-* ***[Procédure de migration de V1 vers V2](https://github.com/SN-RECIT-formation-a-distance/.github/wiki/Proc%C3%A9dure-de-migration-de-V1-vers-V2)*** 
+* atto_htmlbootstrapeditor-v1.0.2-stable.zip 
