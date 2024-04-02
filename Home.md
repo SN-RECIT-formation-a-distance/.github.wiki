@@ -2,7 +2,6 @@
 # Latest package for Moodle 4.1
 Plugins maintained by [Centre de services scolaire Beauce-Etchemin](https://cssbe.gouv.qc.ca)
 ## Download : [plugins_recit_2_avril_2024.zip](https://github.com/SN-RECIT-formation-a-distance/.github/blob/main/wiki/releases/plugins_recit_2_avril_2024.zip)
-### [Procedure](https://github.com/SN-RECIT-formation-a-distance/.github/wiki/Proc%C3%A9dure-Moodle-vers-4.1) to upgrade from 3.9-3.11 to 4.1
 ## Package description
 
 ### Step A
