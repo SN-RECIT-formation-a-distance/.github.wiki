@@ -24,6 +24,7 @@
 * [atto_circuit](https://github.com/SN-RECIT-formation-a-distance/mp-atto-recitcircuit/releases)
 * [mod_tab](https://github.com/SN-RECIT-formation-a-distance/moodle-mod_tab/releases)
 * [Activité tour 360](https://github.com/SN-RECIT-formation-a-distance/moodle-mod_recit360tours/releases)
+* [atto_recitmathlive](https://github.com/SN-RECIT-formation-a-distance/moodle-atto_recitmathlive/releases/)
 
 
 
