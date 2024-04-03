@@ -6,7 +6,7 @@ Plugins maintained by [Centre de services scolaire Beauce-Etchemin](https://cssb
 
 ### Step A
 * theme_recit2-v3.1.12-stable.zip
-* format_recit-v3.1.17-stable.zip _(requirement : theme_recit2)_
+* format_recit-v3.1.7-stable.zip _(requirement : theme_recit2)_
 * theme_recit_anglais-v2.1.1-stable.zip _(requirement : theme_recit2)_
 * theme_recit_art-v2.1.1-stable.zip _(requirement : theme_recit2)_
 * theme_recit_francais-v2.1.1-stable.zip _(requirement : theme_recit2)_
