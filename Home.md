@@ -1,12 +1,12 @@
 [](https://avatars.githubusercontent.com/u/59286256?s=200&v=4)
 # Latest package for Moodle 4.1
 Plugins maintained by [Centre de services scolaire Beauce-Etchemin](https://cssbe.gouv.qc.ca)
-## Download : [plugins_recit_2_avril_2024.zip](https://github.com/SN-RECIT-formation-a-distance/.github/blob/main/wiki/releases/plugins_recit_2_avril_2024.zip)
+## Download : [plugins_recit_11_avril_2024.zip](https://github.com/SN-RECIT-formation-a-distance/.github/blob/main/wiki/releases/plugins_recit_11_avril_2024.zip)
 ## Package description
 
 ### Step A
-* theme_recit2-v3.1.12-stable.zip
-* format_recit-v3.1.7-stable.zip _(requirement : theme_recit2)_
+* theme_recit2-v3.1.13-stable.zip
+* format_recit-v3.1.8-stable.zip _(requirement : theme_recit2)_
 * theme_recit_anglais-v2.1.1-stable.zip _(requirement : theme_recit2)_
 * theme_recit_art-v2.1.1-stable.zip _(requirement : theme_recit2)_
 * theme_recit_francais-v2.1.1-stable.zip _(requirement : theme_recit2)_
@@ -18,7 +18,7 @@ Plugins maintained by [Centre de services scolaire Beauce-Etchemin](https://cssb
 ### Step B
 * atto_recittakepicture-v1.16.1-stable.zip (available at moodle.org)
 * filter_recitactivity-v1.18.2-stable.zip
-* local_recitworkplan-v1.3.10-stable.zip
+* local_recitworkplan-v1.4.0-stable.zip
 * mod_recit360tours-v1.0.3-stable.zip
 * mod_recitcahiertraces-v2.3.9-stable.zip
 
