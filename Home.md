@@ -17,7 +17,7 @@ Plugins maintained by [Centre de services scolaire Beauce-Etchemin](https://cssb
 
 ### Step B
 * atto_recittakepicture-v1.16.1-stable.zip (available at moodle.org)
-* filter_recitactivity-v1.18.3-stable.zip
+* filter_recitactivity-v1.18.4-stable.zip
 * local_recitworkplan-v1.4.0-stable.zip
 * mod_recit360tours-v1.0.3-stable.zip
 * mod_recitcahiertraces-v2.3.9-stable.zip
