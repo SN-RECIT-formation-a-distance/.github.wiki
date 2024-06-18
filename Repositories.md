@@ -20,6 +20,7 @@
 * [theme_recit_science](https://github.com/SN-RECIT-formation-a-distance/recitfad-moodle-plugin-theme-recit-science/releases) `Child theme`
 * [theme_recitlegacy](https://github.com/SN-RECIT-formation-a-distance/mp-theme-recit-legacy/releases) `Child theme`
 * [theme_recitfp](https://github.com/SN-RECIT-formation-a-distance/moodle-theme_recitfp/releases) `Optional child theme`
+* [theme_recitfp2](https://github.com/SN-RECIT-formation-a-distance/moodle-theme_recitfp2/releases) `Optional child theme`
 * [theme_recitsae](https://github.com/SN-RECIT-formation-a-distance/moodle-theme_recitsae/releases) `Optional child theme`
 * [atto_circuit](https://github.com/SN-RECIT-formation-a-distance/mp-atto-recitcircuit/releases)
 * [mod_tab](https://github.com/SN-RECIT-formation-a-distance/moodle-mod_tab/releases)
