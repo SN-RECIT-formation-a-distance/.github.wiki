@@ -1,5 +1,5 @@
 [](https://avatars.githubusercontent.com/u/59286256?s=200&v=4)
-# Latest package for Moodle 4.1
+# Latest package for Moodle 4.1 to 4.3
 Plugins maintained by [Centre de services scolaire Beauce-Etchemin](https://cssbe.gouv.qc.ca)
 ## Download : [plugins_recit_26_aout_2024.zip](https://github.com/SN-RECIT-formation-a-distance/.github/blob/main/wiki/releases/plugins_recit_26_aout_2024.zip)
 ## Package description
