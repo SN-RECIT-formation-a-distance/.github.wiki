@@ -35,5 +35,5 @@ Plugins maintained by [Centre de services scolaire Beauce-Etchemin](https://cssb
 * tool_htmlbootstrapeditor-v1.0.16-stable.zip
 * atto_htmlbootstrapeditor-v1.0.4-stable.zip 
 
-### Beta release (optional)
+### (optional)
 * atto_recitmathlive-v1.0.6-stable.zip
