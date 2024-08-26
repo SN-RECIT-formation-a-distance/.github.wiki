@@ -1,39 +1,39 @@
 [](https://avatars.githubusercontent.com/u/59286256?s=200&v=4)
 # Latest package for Moodle 4.1
 Plugins maintained by [Centre de services scolaire Beauce-Etchemin](https://cssbe.gouv.qc.ca)
-## Download : [plugins_recit_19_avril_2024.zip](https://github.com/SN-RECIT-formation-a-distance/.github/blob/main/wiki/releases/plugins_recit_19_avril_2024.zip)
+## Download : [plugins_recit_26_aout_2024.zip](https://github.com/SN-RECIT-formation-a-distance/.github/blob/main/wiki/releases/plugins_recit_26_aout_2024.zip)
 ## Package description
 
 ### Step A
-* theme_recit2-v3.1.14-stable.zip
-* format_recit-v3.1.8-stable.zip _(requirement : theme_recit2)_
-* theme_recit_anglais-v2.1.1-stable.zip _(requirement : theme_recit2)_
-* theme_recit_art-v2.1.1-stable.zip _(requirement : theme_recit2)_
-* theme_recit_francais-v2.1.1-stable.zip _(requirement : theme_recit2)_
-* theme_recit_histoire-v2.1.1-stable.zip _(requirement : theme_recit2)_
-* theme_recit_mathematique-v2.1.1-stable.zip _(requirement : theme_recit2)_
-* theme_recit_science-v2.1.1-stable.zip _(requirement : theme_recit2)_
-* theme_recitlegacy-v1.2.1-stable.zip _(requirement : theme_recit2)_
+* theme_recit2-v3.2.5-stable.zip
+* format_recit-v3.1.9-stable.zip _(requirement : theme_recit2)_
+* theme_recit_anglais-v2.1.2-stable.zip _(requirement : theme_recit2)_
+* theme_recit_art-v2.1.2-stable.zip _(requirement : theme_recit2)_
+* theme_recit_francais-v2.1.2-stable.zip _(requirement : theme_recit2)_
+* theme_recit_histoire-v2.1.2-stable.zip _(requirement : theme_recit2)_
+* theme_recit_mathematique-v2.1.2-stable.zip _(requirement : theme_recit2)_
+* theme_recit_science-v2.1.2-stable.zip _(requirement : theme_recit2)_
+* theme_recitlegacy-v1.2.2-stable.zip _(requirement : theme_recit2)_
 
 ### Step B
-* atto_recittakepicture-v1.16.1-stable.zip (available at moodle.org)
-* filter_recitactivity-v1.18.4-stable.zip
-* local_recitworkplan-v1.4.0-stable.zip
-* mod_recit360tours-v1.0.3-stable.zip
-* mod_recitcahiertraces-v2.3.9-stable.zip
+* atto_recittakepicture-v1.16.2-stable.zip (available at moodle.org)
+* filter_recitactivity-v1.19.0-stable.zip
+* local_recitworkplan-v1.4.2-stable.zip
+* mod_recit360tours-v1.0.5-stable.zip
+* mod_recitcahiertraces-v2.3.11-stable.zip
 
 ### Step C
-* atto_circuit-v1.16.3-stable.zip
-* atto_recitautolink-v1.18.1-stable.zip _(requirement : filter_recitactivity)_ 
-* block_recitworkplan-v1.1.1-stable.zip _(requirement : local_recitworkplan)_
-* filter_recitcahiertraces-v2.3.1-stable.zip _(requirement : mod_recitcahiertraces)_
-* local_recitdashboard-v1.17.8-stable.zip 
-* mod_tab-v1.16.2-stable.zip _(branch of mod_tab)_
-* qtype_numericalrecit-v1.16.3-stable.zip _(requirement : atto_recittakepicture)_
+* atto_circuit-v1.16.5-stable.zip
+* atto_recitautolink-v1.19.0-stable.zip _(requirement : filter_recitactivity)_ 
+* block_recitworkplan-v1.1.3-stable.zip _(requirement : local_recitworkplan)_
+* filter_recitcahiertraces-v2.4.0-stable.zip _(requirement : mod_recitcahiertraces)_
+* local_recitdashboard-v1.18.9-stable.zip 
+* mod_tab-v1.16.3-stable.zip _(branch of mod_tab)_
+* qtype_numericalrecit-v1.16.4-stable.zip _(requirement : atto_recittakepicture)_
 
 ### Step D
-* tool_htmlbootstrapeditor-v1.0.12-stable.zip
+* tool_htmlbootstrapeditor-v1.0.16-stable.zip
 * atto_htmlbootstrapeditor-v1.0.4-stable.zip 
 
 ### Beta release (optional)
-* atto_recitmathlive-v1.0.6-beta.zip
+* atto_recitmathlive-v1.0.6-stable.zip
