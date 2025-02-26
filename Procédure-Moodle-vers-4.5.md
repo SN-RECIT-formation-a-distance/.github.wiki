@@ -36,5 +36,5 @@ Note : les **Warnings** vont disparaitre lorsque vous aurez installé les plugin
 
 En date du 26 février 2025, le plugin filter_embedquestion disponible sur moodle.org(https://moodle.org/plugins/filter_embedquestion) n'est pas offert en version 4.5. Cependant, vous trouverez en pièce jointe une version du développeur pour 4.5 qui est en cours de développement (également l'utilitaire tiny).
 
-[filter_embedquestion.zip](https://github.com/user-attachments/files/18987574/filter_embedquestion.zip)
-[tiny_embedquestion.zip](https://github.com/user-attachments/files/18988854/tiny_embedquestion.zip)
+* [filter_embedquestion.zip](https://github.com/user-attachments/files/18987574/filter_embedquestion.zip)
+* [tiny_embedquestion.zip](https://github.com/user-attachments/files/18988854/tiny_embedquestion.zip)
