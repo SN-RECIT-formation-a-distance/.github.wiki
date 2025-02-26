@@ -26,8 +26,8 @@ Note : les messages Warning seront affichés. Les thèmes et formats de cours ad
 4. Installer les plugins requis pour la branche 4.5 (Plugins du RÉCIT, version 4.5) et purger les caches du navigateur web et de Moodle. Note : pour les serveurs Windows IIS, purger et redémarrer le serveur.
 Note : les **Warnings** vont disparaitre lorsque vous aurez installé les plugins en version 4.5. 
 4. Restaurer le thème de site **RÉCIT Legacy**, un thème enfant de RÉCIT V2 (Admin => Présentation => Thèmes) Note : la version Legacy assure la compatibilité avec les contenus antérieurs développés par le RÉCIT.
-5. Purger tous les caches
-6. Ouvrir la console du navigateur web et vérifier les erreurs. Purger les caches Moodle au besoin.
+5. Purger tous les caches et tester la navigation.
+6. Ouvrir la console du navigateur web et vérifier l'absence d'erreur.
 7. Réactiver les filtres en vous référant à votre saisie d'écran.
 7. Confirmer le bon fonctionnement des cours et désactiver la console de déboguage
 
