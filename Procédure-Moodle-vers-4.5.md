@@ -24,14 +24,14 @@ Note : Si vous possédez un plugin additionnel qui cause un problème, vous devr
 Note : les messages Warning seront affichés. Les thèmes et formats de cours additionnels sont susceptibles d'engendrer des erreurs. Les **Warning** n'empêchent pas la suite de l'installation.
 3. Accepter les nouveaux réglages (vous pourrez les régler plus tard au beoin)
 4. Vérifier la mise à jour suggérée pour vos plugins additionnels (Plugins -> Vue d'ensemble des plugins -> Mises à jour)
-4. Installer les plugins requis pour la branche 4.5 (Plugins du RÉCIT, version 4.5) et purger les caches du navigateur web et de Moodle. Note : pour les serveurs Windows IIS, purger et redémarrer le serveur.
+5. Installer les plugins requis pour la branche 4.5 (Plugins du RÉCIT, version 4.5) et purger les caches du navigateur web et de Moodle. Note : pour les serveurs Windows IIS, purger et redémarrer le serveur.
 Note : les **Warnings** vont disparaitre lorsque vous aurez installé les plugins en version 4.5. 
-4. Restaurer le thème de site **RÉCIT Legacy**, un thème enfant de RÉCIT V2 (Admin => Présentation => Thèmes) Note : la version Legacy assure la compatibilité avec les contenus antérieurs développés par le RÉCIT.
-5. Purger tous les caches et tester la navigation.
-6. Ouvrir la console du navigateur web et vérifier l'absence d'erreur.
-7. Accéder à «Vérifications serveur» et s'assurer que le status «ok» est présent (Serveur -> Environnement) 
-8. Réactiver les filtres en vous référant à votre saisie d'écran.
-9. Confirmer le bon fonctionnement des cours et désactiver la console de déboguage
+6. Restaurer le thème de site **RÉCIT Legacy**, un thème enfant de RÉCIT V2 (Admin => Présentation => Thèmes) Note : la version Legacy assure la compatibilité avec les contenus antérieurs développés par le RÉCIT.
+7. Purger tous les caches et tester la navigation.
+8. Ouvrir la console du navigateur web et vérifier l'absence d'erreur.
+9. Accéder à «Vérifications serveur» et s'assurer que le status «ok» est présent (Serveur -> Environnement) 
+10. Réactiver les filtres en vous référant à votre saisie d'écran.
+11. Confirmer le bon fonctionnement des cours et désactiver la console de déboguage
 
 En date du 26 février 2025, le plugin filter_embedquestion disponible sur moodle.org(https://moodle.org/plugins/filter_embedquestion) n'est pas offert en version 4.5. Cependant, vous trouverez en pièce jointe une version du développeur pour 4.5 qui est en cours de développement.
 
