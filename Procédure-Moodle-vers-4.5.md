@@ -33,5 +33,6 @@ Note : les **Warnings** vont disparaitre lorsque vous aurez installé les plugin
 9. Confirmer le bon fonctionnement des cours et désactiver la console de déboguage
 10. Recommandation : passer PHP à la version 8.3
 
+En date du 26 février 2025, le plugin filter_embedquestion disponible sur moodle.org(https://moodle.org/plugins/filter_embedquestion) n'est pas offert en version 4.5. Cependant, vous trouverez en pièce jointe une version du développeur pour 4.5 qui est en cours de développement.
 
-
+[filter_embedquestion.zip](https://github.com/user-attachments/files/18987574/filter_embedquestion.zip)
