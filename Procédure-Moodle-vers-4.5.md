@@ -23,6 +23,7 @@ Note : Si vous possédez un plugin additionnel qui cause un problème, vous devr
 2. Une fois le serveur redémarré, accéder au serveur Moodle par l'interface web afin de terminer le cycle d'installation dans l'interface Moodle.
 Note : les messages Warning seront affichés. Les thèmes et formats de cours additionnels sont susceptibles d'engendrer des erreurs. Les **Warning** n'empêchent pas la suite de l'installation.
 3. Accepter les nouveaux réglages (vous pourrez les régler plus tard au beoin)
+4. Vérifier la mise à jour suggérée pour vos plugins additionnels (Plugins -> Vue d'ensemble des plugins -> Mises à jour)
 4. Installer les plugins requis pour la branche 4.5 (Plugins du RÉCIT, version 4.5) et purger les caches du navigateur web et de Moodle. Note : pour les serveurs Windows IIS, purger et redémarrer le serveur.
 Note : les **Warnings** vont disparaitre lorsque vous aurez installé les plugins en version 4.5. 
 4. Restaurer le thème de site **RÉCIT Legacy**, un thème enfant de RÉCIT V2 (Admin => Présentation => Thèmes) Note : la version Legacy assure la compatibilité avec les contenus antérieurs développés par le RÉCIT.
