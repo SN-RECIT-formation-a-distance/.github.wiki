@@ -1,0 +1,32 @@
+## Étapes à suivre
+
+### Copie de sécurité
+1. Placer le serveur Moodle en maintenance (Admin => Serveur => Mode de maintenance)
+2. Faire une copie de sécurité de votre serveur
+
+### Préparation du serveur
+1. S'assurer que la **dernière version du pack 4.1-4.3** plugins du RÉCIT est installée sur le serveur.
+Note : **Assurez-vous que le plugin mod_recitcahiertraces-v2.4.1-stable.zip est installé sur votre serveur**.
+2. Accéder au serveur et placer le thème Boost par défaut (Présentation -> sélecteur de thème)
+3. Télécharger localement le pack RÉCIT Moodle 4.5
+4. Vérifier la disponibilité sur moodle.org de vos plugins additionnels en version 4.5 (Plugins-> vue d'ensemble des plugins -> Plugins additionnels)
+
+5. Activer la console de déboguage (Développement -> Déboguage -> Messages de déboguage à Développeur et informations de déboguage cochée)
+6. Accéder à la gestion des filtres et prendre une saisie d'écran Plugins activés -> Gestion des filtres
+7. Désactiver tous les filtres
+
+### Changement de branche vers Moodle 4.5 (cette procédure s'applique pour les installations GIT)
+1. Suivre les directives relatives au changement de branche vers [Moodle 4.5](https://docs.moodle.org/405/en/Git_for_Administrators)
+Note : il est possible que vous deviez appliquer # Switch to track this branch
+git checkout -f MOODLE_405_STABLE. À UTILISER AVEC PRÉCAUTION si vous souhaitez forcer le checkout.
+Note : Si vous possédez un plugin additionnel qui cause un problème, vous devrez peut être l'ignorer en localisant le répertoire et en renommant celui-ci.
+2. Une fois le serveur redémarré, accéder au serveur Moodle par l'interface web afin de terminer le cycle d'installation dans l'interface Moodle.
+Note : les messages Warning seront affichés. Les thèmes et formats de cours additionnels sont susceptibles d'engendrer des erreurs. Les **Warning** n'empêchent pas la suite de l'installation.
+3. Accepter les nouveaux réglages (vous pourrez les régler plus tard au beoin)
+4. Installer les plugins requis pour la branche 4.5 (Plugins du RÉCIT, version 4.5) et purger les caches du navigateur web et de Moodle. Note : pour les serveurs Windows IIS, purger et redémarrer le serveur.
+4. Restaurer le thème de site RÉCIT Legacy, un thème enfant de RÉCIT V2 (Admin => Présentation => Sélecteur de thème)
+5. Valider l'installation en activant la console de déboguage et les message d'erreur (Admin => Développement=> Déboguage)
+6. Confirmer le bon fonctionnement des cours et désactiver la console de déboguage
+
+
+
