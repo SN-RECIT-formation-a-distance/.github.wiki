@@ -28,8 +28,9 @@ Note : les **Warnings** vont disparaitre lorsque vous aurez installé les plugin
 4. Restaurer le thème de site **RÉCIT Legacy**, un thème enfant de RÉCIT V2 (Admin => Présentation => Thèmes) Note : la version Legacy assure la compatibilité avec les contenus antérieurs développés par le RÉCIT.
 5. Purger tous les caches et tester la navigation.
 6. Ouvrir la console du navigateur web et vérifier l'absence d'erreur.
-7. Réactiver les filtres en vous référant à votre saisie d'écran.
-7. Confirmer le bon fonctionnement des cours et désactiver la console de déboguage
+7. Accéder «Vérifications serveur» et s'assurer que le status «ok» est présent (Serveur -> Environnement) 
+8. Réactiver les filtres en vous référant à votre saisie d'écran.
+9. Confirmer le bon fonctionnement des cours et désactiver la console de déboguage
 
 
 
