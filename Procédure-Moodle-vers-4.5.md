@@ -32,6 +32,7 @@ Note : les **Warnings** vont disparaitre lorsque vous aurez installé les plugin
 9. Accéder à «Vérifications serveur» et s'assurer que le status «ok» est présent (Serveur -> Environnement) 
 10. Réactiver les filtres en vous référant à votre saisie d'écran.
 11. Confirmer le bon fonctionnement des cours et désactiver la console de déboguage
+12. Recommandation: Affecter Tiny MCE comme éditeur par défaut (Plugins -> Gérer les éditeurs) Conserver Tiny au premier rang.
 
 En date du 26 février 2025, le plugin filter_embedquestion disponible sur moodle.org(https://moodle.org/plugins/filter_embedquestion) n'est pas offert en version 4.5. Cependant, vous trouverez en pièce jointe une version du développeur pour 4.5 qui est en cours de développement.
 
