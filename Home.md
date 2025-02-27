@@ -1,5 +1,5 @@
 [](https://avatars.githubusercontent.com/u/59286256?s=200&v=4)
-# Last package for Moodle 4.1 to 4.3 (4.5 available soon)
+# Last package for Moodle 4.1 to 4.3 [Package for Moodle 4.5 is also available for migration to 4.5 with the instructions](https://github.com/SN-RECIT-formation-a-distance/.github/wiki/Proc%C3%A9dure-Moodle-vers-4.5)
 Plugins maintained by [Centre de services scolaire Beauce-Etchemin](https://cssbe.gouv.qc.ca)
 ## Download : [plugins_recit_27_fevrier_2025.zip](https://github.com/SN-RECIT-formation-a-distance/.github/blob/main/wiki/releases/plugins_recit_27_fevrier_2025.zip)
 ## Package description
