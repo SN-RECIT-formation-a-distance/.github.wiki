@@ -8,7 +8,7 @@
 1. S'assurer que la [**dernière version du pack 4.1-4.3**](https://github.com/SN-RECIT-formation-a-distance/.github/blob/main/wiki/releases/plugins_recit_27_fevrier_2025.zip) plugins du RÉCIT est installée sur le serveur.
 > Note : **Assurez-vous que le plugin mod_recitcahiertraces-v2.4.1-stable.zip est installé sur votre serveur**.
 2. Accéder au serveur et placer le thème Boost par défaut (Présentation -> sélecteur de thème).
-3. Télécharger localement le [**pack RÉCIT Moodle 4.5**](https://github.com/SN-RECIT-formation-a-distance/.github/blob/main/wiki/releases/plugins-recit-moodle-4.5.zip). Le pack sera installé après le changement de branche Moodle 4.5.
+3. Télécharger localement le [**pack RÉCIT Moodle 4.5 du 13 mars 2025**](https://github.com/SN-RECIT-formation-a-distance/.github/blob/main/wiki/releases/plugins-recit-moodle-4.5_13_mars_2025.zip). Le pack sera installé après le changement de branche Moodle 4.5.
 4. Vérifier la disponibilité sur moodle.org de vos plugins additionnels en version 4.5 (Plugins-> vue d'ensemble des plugins -> Plugins additionnels).
 
 5. Activer la console de déboguage (Développement -> Déboguage -> Messages de déboguage à Développeur et informations de déboguage cochée).
