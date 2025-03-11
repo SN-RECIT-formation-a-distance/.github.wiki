@@ -1,8 +1,9 @@
-[](https://avatars.githubusercontent.com/u/59286256?s=200&v=4)
-# Last package for Moodle 4.1 to 4.3
+## [Latest package for Moodle 4.5 is available for migration to 4.5 with the instructions](https://github.com/SN-RECIT-formation-a-distance/.github/wiki/Proc%C3%A9dure-Moodle-vers-4.5)
+
+## Update package is also available for Moodle 4.1 to 4.3 : [plugins_recit_27_fevrier_2025.zip](https://github.com/SN-RECIT-formation-a-distance/.github/blob/main/wiki/releases/plugins_recit_27_fevrier_2025.zip)
 Plugins maintained by [Centre de services scolaire Beauce-Etchemin](https://cssbe.gouv.qc.ca)
-## Download : [plugins_recit_27_fevrier_2025.zip](https://github.com/SN-RECIT-formation-a-distance/.github/blob/main/wiki/releases/plugins_recit_27_fevrier_2025.zip)
-## Package description for Moodle 4.1 to 4.3
+
+### Package description for Moodle 4.1 to 4.3 (27 fevrier 2025)
 
 ### Step A
 * theme_recit2-v3.2.6-stable.zip
@@ -37,5 +38,3 @@ Plugins maintained by [Centre de services scolaire Beauce-Etchemin](https://cssb
 
 ### (optional)
 * atto_recitmathlive-v1.0.6-stable.zip
-
-[Package for Moodle 4.5 is also available for migration to 4.5 with the instructions](https://github.com/SN-RECIT-formation-a-distance/.github/wiki/Proc%C3%A9dure-Moodle-vers-4.5)
