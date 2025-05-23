@@ -22,9 +22,9 @@
 * [theme_recitfp](https://github.com/SN-RECIT-formation-a-distance/moodle-theme_recitfp/releases) `Optional child theme`
 * [theme_recitfp2](https://github.com/SN-RECIT-formation-a-distance/moodle-theme_recitfp2/releases) `Optional child theme`
 * [theme_recitsae](https://github.com/SN-RECIT-formation-a-distance/moodle-theme_recitsae/releases) `Optional child theme`
-* [tiny_recitautolink](https://github.com/SN-RECIT-formation-a-distance/moodle-tiny_recitautolink)
-* [tiny_recittakepicture](https://github.com/SN-RECIT-formation-a-distance/moodle-tiny_recittakepicture)
-* [tiny_htmlbootstrapeditor](https://github.com/SN-RECIT-formation-a-distance/moodle-tiny_htmlbootstrapeditor)
+* [tiny_recitautolink](https://github.com/SN-RECIT-formation-a-distance/moodle-tiny_recitautolink/releases)
+* [tiny_recittakepicture](https://github.com/SN-RECIT-formation-a-distance/moodle-tiny_recittakepicture/releases)
+* [tiny_htmlbootstrapeditor](https://github.com/SN-RECIT-formation-a-distance/moodle-tiny_htmlbootstrapeditor/releases)
 * [atto_circuit](https://github.com/SN-RECIT-formation-a-distance/mp-atto-recitcircuit/releases)
 * [mod_tab](https://github.com/SN-RECIT-formation-a-distance/moodle-mod_tab/releases)
 * [Activité tour 360](https://github.com/SN-RECIT-formation-a-distance/moodle-mod_recit360tours/releases)
