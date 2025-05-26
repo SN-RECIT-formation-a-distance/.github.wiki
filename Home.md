@@ -3,7 +3,7 @@
 Package for Moodle 4.1 to 4.3 is still available  : [plugins_recit_27_fevrier_2025.zip](https://github.com/SN-RECIT-formation-a-distance/.github/blob/main/wiki/releases/plugins_recit_27_fevrier_2025.zip)
 Plugins maintained by [Centre de services scolaire Beauce-Etchemin](https://cssbe.gouv.qc.ca)
 
-### Package description for Moodle 4.5 (23 mai 2025)
+### Package description [pack RÉCIT Moodle 4.5 - 23 mai 2025](https://github.com/SN-RECIT-formation-a-distance/.github/blob/main/wiki/releases/plugins-recit-moodle-4.5_23_mai_2025.zip)
 
 ### Step A
 * theme_recit2-v4.0.3-stable.zip
