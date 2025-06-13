@@ -6,7 +6,7 @@
 
 ### Préparation du serveur
 1. S'assurer que la [**dernière version du pack 4.1-4.3**](https://github.com/SN-RECIT-formation-a-distance/.github/blob/main/wiki/releases/plugins_recit_27_fevrier_2025.zip) plugins du RÉCIT est installée sur le serveur.
-> Note : **Assurez-vous que le plugin mod_recitcahiertraces-v2.4.1-stable.zip est installé sur votre serveur**.
+ ## Note : Assurez-vous que le plugin mod_recitcahiertraces-v2.4.1-stable.zip est installé sur votre serveur.
 2. Accéder au serveur et placer le thème Boost par défaut (Présentation -> sélecteur de thème).
 3. Télécharger localement le [**pack RÉCIT Moodle 4.5 du 23 mai 2025**](https://github.com/SN-RECIT-formation-a-distance/.github/blob/main/wiki/releases/plugins-recit-moodle-4.5_23_mai_2025.zip). Le pack sera installé après le changement de branche Moodle 4.5. Vous pouvez également télécharger les plugins à la pièce à partir des [Repositories](https://github.com/SN-RECIT-formation-a-distance/.github/wiki/Repositories)
 4. Vérifier la disponibilité sur moodle.org de vos plugins additionnels en version 4.5 (Plugins-> vue d'ensemble des plugins -> Plugins additionnels).
@@ -33,6 +33,10 @@
 10. Réactiver les filtres en vous référant à votre saisie d'écran.
 11. Confirmer le bon fonctionnement des cours et désactiver la console de déboguage
 12. Recommandation: Affecter Tiny MCE comme éditeur par défaut (Plugins -> Gérer les éditeurs) Conserver Tiny au premier rang.
+ 
+## Note pour le changement vers 4.5 
+* Le plugin qtype_ordering a été intégré dans Moodle (core plugin). L'administrateur doit déplacer le dossier de son plugin additionnel afin de permettre l'arrivée du dossier par le changement de branche (version native de qtype_ordering dans Moodle)
+* Si vous possédez le module d'activité mod_pdfannotator, vous devrez substituer le plugin lors du changement de branche car la version 4.3 du plugin va vous empêcher de passer à la version 4.5  [https://moodle.org/plugins/mod_pdfannotator/versions](https://moodle.org/plugins/mod_pdfannotator/versions)
 
 > En date du 26 février 2025, le plugin filter_embedquestion disponible sur moodle.org(https://moodle.org/plugins/filter_embedquestion) n'est pas offert en version 4.5. Cependant, vous trouverez en pièce jointe une version du développeur pour 4.5 qui est en cours de développement (également l'utilitaire tiny).
 
