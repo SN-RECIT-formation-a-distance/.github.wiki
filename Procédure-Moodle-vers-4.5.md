@@ -37,6 +37,7 @@
 ## Note pour le changement vers 4.5 
 * Le plugin qtype_ordering a été intégré dans Moodle (core plugin). L'administrateur doit déplacer le dossier de son plugin additionnel afin de permettre l'arrivée du dossier par le changement de branche (version native de qtype_ordering dans Moodle)
 * Si vous possédez le module d'activité mod_pdfannotator, vous devrez substituer le plugin lors du changement de branche car la version 4.3 du plugin va vous empêcher de passer à la version 4.5  [https://moodle.org/plugins/mod_pdfannotator/versions](https://moodle.org/plugins/mod_pdfannotator/versions)
+* Le plugin [https://moodle.org/plugins/filter_h5p/versions](https://moodle.org/plugins/filter_h5p/versions) est obsolète, vous pouvez le désinstaller
 
 > En date du 26 février 2025, le plugin filter_embedquestion disponible sur moodle.org(https://moodle.org/plugins/filter_embedquestion) n'est pas offert en version 4.5. Cependant, vous trouverez en pièce jointe une version du développeur pour 4.5 qui est en cours de développement (également l'utilitaire tiny).
 
