@@ -2,7 +2,7 @@
 
 Plugins maintained by [Centre de services scolaire Beauce-Etchemin](https://cssbe.gouv.qc.ca)
 
-### Package description [pack RÉCIT Moodle 4.5 - 27 février 2026](https://github.com/SN-RECIT-formation-a-distance/.github/blob/main/wiki/releases/plugins-recit-moodle-4.5_27_fevrier_2026.zip)
+### Package description [pack RÉCIT Moodle 4.5 - 12 mars 2026](https://github.com/SN-RECIT-formation-a-distance/.github/blob/main/wiki/releases/plugins-recit-moodle-4.5_12_mars_2026.zip)
 
 ### Step A
 * format_recit-v4.2.1-stable.zip
