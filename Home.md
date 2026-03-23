@@ -2,23 +2,23 @@
 
 Plugins maintained by [Centre de services scolaire Beauce-Etchemin](https://cssbe.gouv.qc.ca)
 
-### Package description [pack RÉCIT Moodle 4.5 - 12 mars 2026](https://github.com/SN-RECIT-formation-a-distance/.github/blob/main/wiki/releases/plugins-recit-moodle-4.5_12_mars_2026.zip)
+### Package description [pack RÉCIT Moodle 4.5 - 23 mars 2026](https://github.com/SN-RECIT-formation-a-distance/.github/blob/main/wiki/releases/plugins-recit-moodle-4.5_23_mars_2026.zip)
 
 ### Step A
-* format_recit-v4.2.3-stable.zip
+* format_recit-v4.2.4-stable.zip
 * theme_recit_anglais-v3.0.0-stable.zip
 * theme_recit_art-v3.0.0-stable.zip
 * theme_recit_francais-v3.0.0-stable.zip
 * theme_recit_histoire-v3.0.0-stable.zip
 * theme_recit_mathematique-v3.0.0-stable.zip
 * theme_recit_science-v3.0.0-stable.zip
-* theme_recit2-v4.1.6-stable.zip
+* theme_recit2-v4.1.7-stable.zip
 * theme_recitlegacy-v2.0.0-stable.zip
 
 ### Step B
 * assignfeedback_recitannotation-v1.2.2-beta.zip
 * atto_recittakepicture-v1.16.2-stable.zip
-* filter_recitactivity-v2.0.3-stable.zip
+* filter_recitactivity-v2.0.4-stable.zip
 * local_recitdashboard-v2.0.4-stable.zip
 * local_recitworkplan-v2.0.4-stable.zip
 * mod_recit360tours-v2.0.2-stable.zip
