@@ -33,7 +33,7 @@
 3. Accepter les nouveaux réglages (vous pourrez les régler plus tard au besoin).
 
 `Les plugins additionnels seront déclarés "Absent du disque dur". Vous devez les déplacer vers le dossier public tout en respectant l'arborescence. Vous devez consulter la liste des plugins à déplacer : /admin/plugins.php#missing `
-> Un script (à utiliser à vos risques) a été partagé par le CSSBE afin de faciliter le déplacement.
+
 4. Vérifier la mise à jour suggérée pour vos plugins additionnels (Plugins -> Vue d'ensemble des plugins -> Mises à jour).
 5. Installer les plugins requis pour la branche 5.1 (Plugins du RÉCIT, version 5.1) et purger les caches du navigateur web et de Moodle. Note : pour les serveurs Windows IIS, purger et redémarrer le serveur.
 > Note : les **Warnings** vont disparaitre lorsque vous aurez installé les plugins en version 5.1. 
