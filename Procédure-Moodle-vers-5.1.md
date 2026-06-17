@@ -47,5 +47,7 @@
 10. Réactiver les filtres en vous référant à votre saisie d'écran.
 11. Confirmer le bon fonctionnement des cours et désactiver la console de déboguage
 
- 
+> Note : Nous avons remarqué une capacité absente lors de la confirmation qui cause un message d'erreur lors de l'ouverture de l'éditeur de texte tiny. Si vous éprouvez cette situation, un correctif consiste à appliquer la requête SQL suivante :
+`` INSERT INTO `mdl_capabilities` ( `name`, `captype`, `contextlevel`, `component`, `riskbitmask`) VALUES`
+`(  'tiny/media:use',   'read', 70, 'tiny_media',   0);``
 
