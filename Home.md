@@ -1,8 +1,13 @@
-## [Latest package for Moodle 4.5 is available for migration to 4.5 
+## Package for Moodle 4.5
 
 Plugins maintained by [Centre de services scolaire Beauce-Etchemin](https://cssbe.gouv.qc.ca)
 
-### Package description [pack RÉCIT Moodle 4.5 - 23 mars 2026](https://github.com/SN-RECIT-formation-a-distance/.github/blob/main/wiki/releases/plugins-recit-moodle-4.5_23_mars_2026.zip)
+
+### Download [pack RÉCIT Moodle 4.5 - 23 mars 2026](https://github.com/SN-RECIT-formation-a-distance/.github/blob/main/wiki/releases/plugins-recit-moodle-4.5_23_mars_2026.zip)
+
+<details>
+  <summary><b>🛠️ Pack description</b></summary>
+
 
 ### Step A
 * format_recit-v4.2.4-stable.zip
@@ -36,3 +41,5 @@ Plugins maintained by [Centre de services scolaire Beauce-Etchemin](https://cssb
 
 ### (optional)
 * local_disablerightclick-v1.4.0.zip
+
+</details>
