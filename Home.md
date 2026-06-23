@@ -43,3 +43,5 @@ Plugins maintained by [Centre de services scolaire Beauce-Etchemin](https://cssb
 * local_disablerightclick-v1.4.0.zip
 
 </details>
+
+### Download pre release [pack RÉCIT Moodle 5.1 - 22 juin 2026](https://github.com/SN-RECIT-formation-a-distance/.github/blob/main/wiki/releases/pack-moodle-501-22-juin-2026.zip)
