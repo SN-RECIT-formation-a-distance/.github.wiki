@@ -45,3 +45,4 @@ Plugins maintained by [Centre de services scolaire Beauce-Etchemin](https://cssb
 </details>
 
 ### Download pre release [pack RÉCIT Moodle 5.1 - 22 juin 2026](https://github.com/SN-RECIT-formation-a-distance/.github/blob/main/wiki/releases/pack-moodle-501-22-juin-2026.zip)
+Nous avons préparé une procédure du changement de branche Moodle [Consulter la procédure](https://github.com/SN-RECIT-formation-a-distance/.github/wiki/Proc%C3%A9dure-Moodle-vers-5.1)
