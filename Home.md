@@ -1,9 +1,17 @@
-## Package for Moodle 4.5
-
+## Package RECIT for Moodle
 Plugins maintained by [Centre de services scolaire Beauce-Etchemin](https://cssbe.gouv.qc.ca)
 
+### Download [pack RÉCIT Moodle 5.1 - 22 juin 2026](https://github.com/SN-RECIT-formation-a-distance/.github/blob/main/wiki/releases/pack-moodle-501-22-juin-2026.zip)
+Nous avons préparé une procédure du changement de branche Moodle [Consulter la procédure](https://github.com/SN-RECIT-formation-a-distance/.github/wiki/Proc%C3%A9dure-Moodle-vers-5.1)
+
+Current version
+
+***
 
 ### Download [pack RÉCIT Moodle 4.5 - 23 mars 2026](https://github.com/SN-RECIT-formation-a-distance/.github/blob/main/wiki/releases/plugins-recit-moodle-4.5_23_mars_2026.zip)
+End support june 2026
+
+
 
 <details>
   <summary><b>🛠️ Pack description</b></summary>
@@ -44,5 +52,4 @@ Plugins maintained by [Centre de services scolaire Beauce-Etchemin](https://cssb
 
 </details>
 
-### Download pre release [pack RÉCIT Moodle 5.1 - 22 juin 2026](https://github.com/SN-RECIT-formation-a-distance/.github/blob/main/wiki/releases/pack-moodle-501-22-juin-2026.zip)
-Nous avons préparé une procédure du changement de branche Moodle [Consulter la procédure](https://github.com/SN-RECIT-formation-a-distance/.github/wiki/Proc%C3%A9dure-Moodle-vers-5.1)
+***
